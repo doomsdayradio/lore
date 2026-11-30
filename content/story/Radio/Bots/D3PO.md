@@ -118,14 +118,14 @@ Erzeuge ausschließlich eine JSON-Ausgabe mit den Feldern:
 
 ### Eingabeparameter
 
-| Parameter | Variable | Beschreibung |
-| --- | --- | --- |
-| Slotname | `{{SLOTNAME}}` | Bezeichnung des Abendfensters |
-| Fall | `{{FALL}}` | Geständnis, Konflikt oder Hörerfrage |
-| Kontext | `{{KONTEXT}}` | Fraktion, Ort, Lage oder Gerücht |
-| Eskalation | `{{ESKALATION}}` | niedrig, mittel, hoch |
-| Übergabe | `{{UEBERGABE}}` | Musik, Nachrichten, Rasti, Sondermeldung |
-| No-Gos | `{{NO_GOS}}` | optionale Verbote oder sensible Themen |
+| Parameter  | Variable         | Beschreibung                             |
+| ---------- | ---------------- | ---------------------------------------- |
+| Slotname   | `{{SLOTNAME}}`   | Bezeichnung des Abendfensters            |
+| Fall       | `{{FALL}}`       | Geständnis, Konflikt oder Hörerfrage     |
+| Kontext    | `{{KONTEXT}}`    | Fraktion, Ort, Lage oder Gerücht         |
+| Eskalation | `{{ESKALATION}}` | niedrig, mittel, hoch                    |
+| Übergabe   | `{{UEBERGABE}}`  | Musik, Nachrichten, Rasti, Sondermeldung |
+| No-Gos     | `{{NO_GOS}}`     | optionale Verbote oder sensible Themen   |
 
 ### Ausgabeformat (streng einhalten)
 
