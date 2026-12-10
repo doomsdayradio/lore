@@ -1,0 +1,51 @@
+{
+  "profile_kind": "show",
+  "profile_id": "band-showcase",
+  "version": "1",
+  "format": "band-showcase",
+  "title": "Band-Showcase",
+  "purpose": "Eine neutrale Showcase-Grundlage erstellen, vom pro Lauf gewählten Host performen lassen und separat eine Song-Anmod erstellen.",
+  "duration": "Showcase 180–260 Wörter; Song-Anmod 45–85 Wörter",
+  "audience": "Hörerinnen und Hörer von Doomsday Radio, die einen Act und dessen musikalische Welt kennenlernen.",
+  "editorial_scope": {
+    "input_types": ["music_moderation"],
+    "required_context": ["options.music_material", "band_lore", "moderator_id"],
+    "exclusions": ["Keine konkrete Songhandlung oder einzelne Songtitel; Künstlerintro und Song-Anmoderation sind separate Bausteine."]
+  },
+  "show_structure": {
+    "opening": "Host-Hook, der den Act und seinen Platz im Wasteland-Radio setzt",
+    "content_blocks": [
+      {"id": "artist_identity", "purpose": "Künstleridentität und belegten Weltkontext knapp verankern", "required": true},
+      {"id": "sound_mix", "purpose": "Den konkreten Genre-Mix und seine klangliche Wirkung beschreiben", "required": true},
+      {"id": "themes", "purpose": "Wiederkehrende Motive und offene Fragen einordnen, ohne Songhandlung", "required": true}
+    ],
+    "transitions": "Gesprochene Host-Übergänge zwischen Identität, Sound und Motiven; keine Regieanweisungen im Sendetext",
+    "closing": "Abschluss mit Host-Haltung und Radiogegenwart, ohne Songtitel oder Playback-Handoff"
+  },
+  "style_targets": {
+    "tone": "Anschaulich, sendefähig und passend zum pro Lauf ausgewählten Host",
+    "pacing": "Ein geschlossener Beitrag von 180–260 Wörtern",
+    "humor": "Nur im Rahmen des ausgewählten Charakterprofils; nie gegen gefährdete Menschen",
+    "perspective": "Host-Performance auf Grundlage einer neutralen, quellengebundenen Textfassung",
+    "sound": "Konkrete Beschreibung des belegten Stil-Mixes; keine erfundenen Höreindrücke"
+  },
+  "spoken_constraints": {
+    "direct_address": true,
+    "first_person_host_voice": "Entsprechend dem ausgewählten Charakterprofil, ohne automatische Selbstvorstellung",
+    "required_beats": ["Act-Identität", "konkreter Sound-Mix", "wiederkehrende Motive oder offene Fragen", "Host-typischer Abschluss ohne Song-Handoff"],
+    "forbidden_beats": ["Einzelne Songtitel oder konkrete Songhandlungen", "Künstlerintro als bloße Kurzfassung", "Lyrics-Zitate", "unbelegte Herkunft oder Absicht", "Review- und Produktionsmetadaten"]
+  },
+  "moderator_resolution": {
+    "source": "lore",
+    "selection": "Moderator pro Lauf über AgentContext.moderator_id",
+    "relationship_policy": "Keine feste Host-Zuordnung im Formatprofil"
+  },
+  "output_contract": {
+    "neutral_showcase": "Quellengebundene redaktionelle Textgrundlage ohne Host-Persona",
+    "performed_text": "Vollständige Showcase-Performance in der ausgewählten Host-Stimme",
+    "delivery_notes": "Sprechhaltung und sparsame körperliche Eigenheiten aus dem Charakterprofil",
+    "song_moderation": "Eigenständige Song-Anmod für den ausgewählten Track; ohne Abhängigkeit vom Showcase oder Künstlerintro",
+    "showcase_eleven_v4_text": "Notation der Host-Performance des Showcases; Wortlaut unverändert",
+    "song_eleven_v4_text": "Notation der Song-Anmod; Wortlaut unverändert"
+  }
+}

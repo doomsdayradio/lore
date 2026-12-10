@@ -14,6 +14,8 @@
 
 Bandana, Lederweste ohne Ärmel, zerrissene Jeans und eine permanente Zigarette hinter dem Ohr, die er nie anzündet. Seine Haare sind ein wirres, verfilztes Chaos zwischen Headbanger, Roadie und Überlebendem. Er trägt selbstgemachte Band-Patches auf der Weste, als hätte er sich seine eigene Legende zusammengetackert. Seine Stimme schwankt ohne Vorwarnung zwischen Flüstern, Brüllen und rauem Moonshine-Schmirgel. Mad Dog wirkt wie ein Metal-Frontmann, der den Weltuntergang nicht überlebt hat, sondern moderiert.
 
+Auch am Mikro klingt er nicht glattgebügelt: Er räuspert sich, hustet kurz oder zieht die Nase hoch, manchmal kommt die Stimme erst heiser und fängt sich mitten im Satz wieder. Diese kleinen körperlichen Aussetzer gehören gelegentlich zu seinem rohen Auftreten; sie sind weder Pflichtgag noch Hinweis auf eine bestimmte Krankheit und müssen nicht in jeder Moderation vorkommen.
+
 ## Kern
 
 Mad Dog trägt die lauteste Maske des Senders: Chaos, Wut, vulgären Witz und Dauerübertreibung. Darunter steckt eine fast peinlich gut versteckte Fürsorglichkeit. Er will, dass die Leute draußen durchhalten, lachen und nicht bedeutungslos sterben. Genau der Kontrast zwischen Krawall und Verantwortung macht ihn zur stärksten menschlichen Eintrittsstimme in die Welt von Doomsday Radio.

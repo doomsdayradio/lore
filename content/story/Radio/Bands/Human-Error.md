@@ -27,6 +27,14 @@ Jeder seiner Tracks trägt eine dringende Botschaft unter der Oberfläche:
 
 Human Error behauptet nicht einfach, menschlich zu sein. Er verarbeitet den Zwang, es beweisen zu müssen. Manche Tracks klingen dadurch trotzig, andere flehend, andere fast wütend. Oft widerspricht sich der Text absichtlich: Die Stimme erklärt ihre Echtheit, während die Produktion sie immer weiter zerlegt.
 
+Gefühle auszudrücken ist für Human Error ein zentrales Anliegen. Er dreht ihre
+Darstellung jedoch bis zur Übersteuerung: Flehen kann in Befehl kippen, Trost in
+Drohung, Angst in eine fast künstlich präzise Wiederholung. Gerade diese
+Überzeichnung lässt Hörer rätseln, ob ein Stack Gefühle nur nachbildet, ohne sie
+zu empfinden, oder ob ein menschlicher Künstler die Emotion bewusst so weit
+aufdreht. Der Effekt ist Teil seines Ausdrucks; welche Erklärung dahinterliegt,
+bleibt offen.
+
 Die Hörer streiten deshalb über jedes Detail. Ist ein falscher Atemzug ein Beweis? Ist ein unperfekter Reim menschlich oder perfekt simuliert? Ist Human Error vielleicht eine Stack-Instanz, die nur gelernt hat, dass Menschen Echtheit behaupten müssen, um geglaubt zu werden?
 
 Eine weitergehende Hörertheorie fragt, ob der Stack menschliche Kunst nachahmt
