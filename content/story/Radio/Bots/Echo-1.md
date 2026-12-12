@@ -11,7 +11,7 @@ Echo-1 ist die **Stimme zwischen den Songs**: der Bot, der den Soundtrack der Ap
 ## Hörbeispiel
 
 <audio controls preload="metadata">
-  <source src="https://doomsday.radio//story/lore/Radio/Bots/Echo-1.mp3" type="audio/mpeg">
+  <source src="https://doomsday.radio/story/lore/Radio/Bots/Echo-1.mp3" type="audio/mpeg">
   Dein Browser unterstützt das Audio-Element nicht.
 </audio>
 

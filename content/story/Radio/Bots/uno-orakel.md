@@ -11,7 +11,7 @@ Denn Tarot-Karten sind in der [Wasteland](../../Kanon/glossar.md#wasteland) nich
 ## Hörbeispiel
 
 <audio controls preload="metadata">
-  <source src="https://doomsday.radio//story/lore/Radio/Bots/uno-orakel.mp3" type="audio/mpeg">
+  <source src="https://doomsday.radio/story/lore/Radio/Bots/uno-orakel.mp3" type="audio/mpeg">
   Dein Browser unterstützt das Audio-Element nicht.
 </audio>
 

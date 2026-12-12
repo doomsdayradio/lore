@@ -11,7 +11,7 @@ Wo [Mad Dog](../../Kanon/glossar.md#mad-dog) eskaliert, [Echo-1](../../Kanon/glo
 ## Hörbeispiel
 
 <audio controls preload="metadata">
-  <source src="https://doomsday.radio//story/lore/Radio/Bots/spotnik.mp3" type="audio/mpeg">
+  <source src="https://doomsday.radio/story/lore/Radio/Bots/spotnik.mp3" type="audio/mpeg">
   Dein Browser unterstützt das Audio-Element nicht.
 </audio>
 

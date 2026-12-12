@@ -3644,7 +3644,7 @@ def _plain_story_text(text: str) -> str:
     """Reduziert Markdown auf agententauglichen, lesbaren Text."""
     text = _strip_housekeeping_lines(text)
     text = re.sub(r"```.*?```", " ", text, flags=re.DOTALL)
-    text = re.sub(r"!\[([^]]*)\]\([^)]*\)", r"\1", text)
+    text = re.sub(r"!\[[^]]*\]\([^)]*\)", " ", text)
     text = re.sub(r"\[([^]]+)\]\([^)]*\)", r"\1", text)
     text = re.sub(r"^\s*#+\s*", "", text, flags=re.MULTILINE)
     text = re.sub(r"[*_`~]", "", text)
@@ -3673,7 +3673,7 @@ def _public_lore_payload(
         "source": rel_key,
         "href": _relative_href(output_root.parent, output_root / out_rel),
         "category": rel.parts[0] if rel.parts else "Weltkern",
-        "subcategory": rel.parts[1] if len(rel.parts) > 1 else None,
+        "subcategory": rel.parts[1] if len(rel.parts) > 2 else None,
         "summary": _extract_overview(text, max_length=320),
         "content": _rewrite_public_glossary_links(_plain_story_text(text)),
       }

@@ -9,7 +9,7 @@
 ## Hörbeispiel
 
 <audio controls preload="metadata">
-  <source src="https://doomsday.radio//story/lore/Radio/Bots/ThermoBot-9.mp3" type="audio/mpeg">
+  <source src="https://doomsday.radio/story/lore/Radio/Bots/ThermoBot-9.mp3" type="audio/mpeg">
   Dein Browser unterstützt das Audio-Element nicht.
 </audio>
 
