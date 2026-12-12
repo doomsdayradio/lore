@@ -78,6 +78,9 @@ jobs:
           fi
           python build_lore_html.py --output dist
 
+      - name: Write redirect stubs for moved pages
+        run: python scripts/write-redirect-stubs.py dist
+
       - name: Validate public lore export
         run: python scripts/validate-lore.py dist/data/lore.json
 

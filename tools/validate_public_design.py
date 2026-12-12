@@ -28,8 +28,14 @@ def fail(path: Path, message: str) -> None:
     raise SystemExit(f"{path}: {message}")
 
 
+REDIRECT_MARKER = '<meta name="doomsday-redirect" content="stub">'
+
+
 def validate_page(path: Path, *, canonical_stylesheet: Path) -> None:
     html = path.read_text(encoding="utf-8")
+    if REDIRECT_MARKER in html:
+        # Weiterleitungsseiten (scripts/write-redirect-stubs.py) sind keine Showcase-Seiten.
+        return
     if "<style" in html.lower():
         fail(path, "inline CSS is forbidden")
     if re.search(r"\sstyle\s*=", html, re.IGNORECASE):
