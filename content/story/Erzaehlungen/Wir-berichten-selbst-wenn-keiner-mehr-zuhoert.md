@@ -1,4 +1,4 @@
-# Wir berichten, selbst wenn keiner mehr zuhört
+# Wir berichten, selbst wenn keiner mehr zuhört (Erzählung)
 ## Eine Kurzgeschichte aus dem Kraterarchiv
 ### Abschnitt 1 – Die Liste
 Nika bemerkte den Stromausfall daran, dass Viktors Kaffeetasse aufhörte zu zittern.

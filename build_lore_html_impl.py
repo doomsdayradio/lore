@@ -492,7 +492,7 @@ SECTION_ORDER = {
 }
 
 GLOSSARY_TARGETS = {
-    "beacons": "Assets/Sateliten/index.md",
+    "beacons": "Assets/Satelliten/index.md",
     "der-orden": "Gruppen/Orden/letzte-migration.md",
     "der-stack": "Gruppen/DerStack/index.md",
     "doomsday-dispatcher": "Charaktere/index.md",
@@ -517,7 +517,7 @@ GLOSSARY_TARGETS = {
     "rasti": "Charaktere/Rasti.md",
     "retros": "Gruppen/Orden/retros.md",
     "roamer": "Gruppen/Roamer/index.md",
-    "satelliten": "Assets/Sateliten/Aufklaerungs-Satelliten.md",
+    "satelliten": "Assets/Satelliten/Aufklaerungs-Satelliten.md",
     "scrip": "Assets/Gegenstaende/Scrip-Zero-Gutscheine.md",
     "spotnik": "Radio/Bots/spotnik.md",
     "stackcast": "Gruppen/DerStack/StackCast.md",
@@ -3668,7 +3668,7 @@ def _public_lore_payload(
       title = _read_markdown_title(text) or rel.stem.replace("-", " ").title()
       out_rel = md_to_html[rel_key]
       entry: dict[str, object] = {
-        "id": f"{index}-{_slugify(rel_key)}",
+        "id": _slugify(rel_key),
         "title": title,
         "source": rel_key,
         "href": _relative_href(output_root.parent, output_root / out_rel),

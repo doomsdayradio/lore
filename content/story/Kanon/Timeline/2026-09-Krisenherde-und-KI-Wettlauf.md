@@ -8,7 +8,7 @@ Im September 2026 verdichten sich mehrere politische, technologische und militä
 - **Zeitraum:** September 2026 (Altweltkalender) / 2221 (Doomsday-Kalender)
 - **Status:** kanonisch
 - **Wichtigkeit:** hoch
-- **Betroffene Gruppen:** spätere Nachwelt, [Der Stack](../../Gruppen/DerStack/der-stack.md), [Doomsday Dispatcher](../glossar.md#doomsday-dispatcher)
+- **Betroffene Gruppen:** spätere Nachwelt, [Der Stack](../../Gruppen/DerStack/index.md), [Doomsday Dispatcher](../glossar.md#doomsday-dispatcher)
 - **Betroffene Orte:** Vereinigte Staaten, China, Iran, Russland, Deutschland
 - **Relevanz für [Doomsday Radio](../glossar.md#doomsday-radio):** belegter Archivstoff über die politische und technologische Vorwelt
 

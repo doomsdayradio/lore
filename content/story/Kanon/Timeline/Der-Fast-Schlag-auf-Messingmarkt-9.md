@@ -1,4 +1,4 @@
-# Der Fast-Schlag auf Messingmarkt 9
+# Der Fast-Schlag auf Messingmarkt 9 (Timeline)
 
 Der Fast-Schlag auf Messingmarkt 9 ist einer der frühen Staffel-1-Fälle, an denen die Wasteland wieder lernt, dass technische Skalierung schneller bestraft wird als rohe Gewalt.
 
@@ -8,7 +8,7 @@ Der Fast-Schlag auf Messingmarkt 9 ist einer der frühen Staffel-1-Fälle, an de
 - **Zeitraum:** vor 2026 / Juni 2066 / 2222 / 2223 / 2224 / 2225 / 2226 / spätere Entwicklung
 - **Status:** kanonisch
 - **Wichtigkeit:** hoch
-- **Betroffene Gruppen:** [Steampunks](../../Gruppen/Steampunks/index.md), [Retros](../../Gruppen/Retros/index.md), [Der Stack](../../Gruppen/DerStack/der-stack.md)
+- **Betroffene Gruppen:** [Steampunks](../../Gruppen/Steampunks/index.md), [Retros](../../Gruppen/Retros/index.md), [Der Stack](../../Gruppen/DerStack/index.md)
 - **Betroffene Orte:** [Messingmarkt 9](../../Orte/Handelsposten/Messingmarkt-9.md), Generatorhäuser, technische Handelsposten
 - **Relevanz für [Doomsday Radio](../glossar.md#doomsday-radio):** früher Staffel-1-Stoff für Warnung, Häme und Technikangst
 

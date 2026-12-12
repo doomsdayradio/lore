@@ -1,32 +1,35 @@
-# AUFRÄUMEN – offene Entscheidungen und Notizen
+# AUFRÄUMEN – Status und offene Entscheidungen
 
-Stand: Phase 1, erster Schritt (Branch `chore/lore-aufraeumen`).
+Branch: `chore/lore-aufraeumen`. Validator: `scripts/validate-lore.py` (im Deploy-Workflow verankert), Stand 0 Fehler.
 
-## Erledigt in Phase 1 (Schritt 1)
+## Erledigt
 
-- Werkstatt-Dateien nach `content/produktion/` verschoben (`git mv`):
-  - `redaktion/`: Stilguide, zwei Systemprompts, Hörbuch-Skript
-  - `radio/`: Redaktionsworkflow, Technik/Pipeline/Finanzierung, Skript- und Folgen-Index der Jagd um Laura
-  - `vorlagen/`: Standardprofil Charaktere, Standardprofil Konflikte, Vorlage Romanerzählung
-- Hörbuch-Audios und Cover nach `content/story/Erzaehlungen/Wir-berichten-selbst-wenn-keiner-mehr-zuhoert/` verschoben (Entscheidung B).
-- Interne Links auf verschobene Dateien entfernt oder als Text belassen.
-- Nicht verschoben, siehe unten: Profil-Konfiguration (Entscheidung A), Staffelplan, Show-Profile, Bot-Konfigurationen.
+- Phase 1: Werkstatt-Dateien nach `content/produktion/`. Bot-, Viktor-Weiss- und Musik-Konfiguration nach `content/produktion/{bots,charaktere,musik}/`. Show-Runtime nach `content/produktion/shows/`. Die Engine lädt sie (svc-agents, Branch `chore/produktions-runtime-laden`).
+- Phase 2:
+  - `Assets/Sateliten` → `Assets/Satelliten` (Pfade in Content und Exporter angepasst).
+  - `Gruppen/Zeros` und `Gruppen/DerStack`: Langtext ist jetzt `index.md`, die Einleitung steht als Abschnitt „Kurzfassung“. Die zweite Datei ist entfernt.
+  - Titel eindeutig: Timeline-Einträge mit Zusatz „(Timeline)“, „Die Jagd um Laura – Radioserie“, Erzählung mit „(Erzählung)“.
+- Phase 3:
+  - `subcategory` nur für Dateien unterhalb eines Unterordners.
+  - Bild-Alt-Text nicht mehr im `content`.
+  - Doppelte Schrägstriche in Bot-URLs entfernt.
+  - `id` ist stabil (Slug aus dem Quellpfad) statt positionsabhängig.
 
 ## Entscheidungen für Menschen
 
-1. **Profil-Konfiguration (Entscheidung A, vorläufig).** Bots, Charaktere, Bands und Shows bleiben in `story/`, weil `svc-agents` (`engine/runner.py`) `character_profile` und `show_profile` direkt aus `lore.json` liest. Erst wenn `svc-agents` eine eigene Konfigurationsdatei liest, können `kind`/`runtime` und die Prompt-Abschnitte aus dem Export. Reihenfolge: zuerst Konsumenten umstellen, dann exportieren.
-2. **Staffelplan der Jagd um Laura** (`Radio/Die-Jagd-um-Laura/staffelplan.md`) bleibt öffentlich, bis entschieden ist, ob er Spoiler enthält.
-3. **Grenzfälle** `Radio/index.md` und `Radio/programm.md`: Die Zeilen mit Links auf Produktionsdokumente wurden entfernt. Die übrigen Werkstatt-Absätze (Pipeline, Automatisierung, Finanzierung) sind noch nicht ausgelagert.
-4. **Doppelte Titel** `Wir berichten …` (Erzählung vs. Kanon-Geschichte): Welche Fassung ist kanonisch? Standard aus der Anweisung: Erzählung bekommt Zusatz „(Erzählung)“.
-5. **Bot-Lore-Teil** (Persönlichkeit, Sendeplatz) unter `Radio/Bots/` lassen oder nach `Charaktere/` verschieben.
-
-## Technische Hinweise
-
-- `id` ist positionsabhängig (`N-slug`). Wenn Einträge entfallen oder umsortiert werden, ändern sich alle folgenden IDs. Vorschlag für Phase 3: ID aus dem Quellpfad ableiten (stabil).
-- Öffentliche Seiten, die entfallen: `story/lore/Redaktion/*` (vier Seiten, siehe `site/site/sitemap.xml`). Für sie braucht es Weiterleitungen oder einen bewussten Verzicht.
-- Audio-URLs der Hörbuch-Dateien ändern sich von `…/Redaktion/Hoerbuecher/…` nach `…/Erzaehlungen/…`. Weiterleitung nötig, falls extern verlinkt.
-- Der aktive Exporter ist `build_lore_html_impl.py` im Repo-Root (vom Workflow aufgerufen). Die Kopie unter `tools/website_generation/` wird nicht verwendet und sollte in Phase 3 entfernt werden.
-- `weltdesign/worldmodel/*.json` enthält Markdown-Auszüge der Radio-Seiten (z. B. `programm.md`). Diese Dateien sind generiert und müssen nach dem Umbau neu erzeugt werden.
+1. **Weiterleitungen.** Öffentliche URLs haben sich geändert:
+   - `story/lore/Assets/Sateliten/*` → `Satelliten/*` (6 Seiten)
+   - `Gruppen/Zeros/zeros.html` und `Gruppen/DerStack/der-stack.html` → `index.html`
+   - `Redaktion/*` (Seiten entfallen)
+   - Audio der Hörbuch-Datei: `Redaktion/Hoerbuecher/…` → `Erzaehlungen/…`
+   Der Hosting-Mechanismus (Bunny) ist im Repo nicht dokumentiert. Bitte Weiterleitungen dort anlegen oder bewusst verzichten.
+2. **Root-`href`.** Die Startseite des Exports bleibt bei `dist/story/index.html`. Das Schema `dist/index.html` würde die öffentliche Startseite verschieben. Der Validator akzeptiert diese Ausnahme ausdrücklich.
+3. **Alte Exporter-Kopie.** `tools/website_generation/build_lore_html_impl.py` wird nicht verwendet, außer von `tools/website_generation/build_lore_html.py`. Entfernen würde auch den dortigen Test-Import berühren (`test_inject_umami_loader.py` nutzt das Modul derselben Gruppe). Bitte entscheiden, ob der ganze Ordner entfernt werden soll.
+4. **Generierte Dateien.** `weltdesign/worldmodel/*.json` und `svc-werbung/.../entity_index.json` enthalten Auszüge aus den geänderten Seiten. Sie müssen nach dem Umbau neu erzeugt werden.
+5. **Grenzfälle.** `Radio/index.md` und `Radio/programm.md`: Die Zeilen mit Links auf Produktionsdokumente sind entfernt. Pipeline- und Finanzierungsabsätze sind noch nicht ausgelagert.
+6. **Staffelplan** `Radio/Die-Jagd-um-Laura/staffelplan.md` bleibt öffentlich. Spoiler-Frage offen.
+7. **Bot-Lore-Teil** (Persönlichkeit, Sendeplatz) bleibt unter `Radio/Bots/`.
+8. **Hörbuch-Ordner** `Erzaehlungen/Wir-berichten…/` enthält Audio und Cover. Der Ordner heißt wie die Erzählungsdatei. Ob das so bleiben soll, bitte bestätigen.
 
 ## Dünne Einträge (Phase 5, nicht erfinden)
 

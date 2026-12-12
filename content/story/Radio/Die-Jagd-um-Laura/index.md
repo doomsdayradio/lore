@@ -1,4 +1,4 @@
-# Die Jagd um Laura
+# Die Jagd um Laura – Radioserie
 
 Radiobearbeitung der gleichnamigen Geschichte aus dem Kanon.
 

@@ -1,6 +1,6 @@
 # Das Ende
 
-2326 ist kein weiteres normales Zukunftsjahr, sondern der Punkt, an dem der [Stack](../../Gruppen/DerStack/der-stack.md) seinen finalen Zustand erreicht hat und Weltgeschichte nicht mehr als offener Konfliktraum, sondern als festgeschriebene Restordnung gelesen wird.
+2326 ist kein weiteres normales Zukunftsjahr, sondern der Punkt, an dem der [Stack](../../Gruppen/DerStack/index.md) seinen finalen Zustand erreicht hat und Weltgeschichte nicht mehr als offener Konfliktraum, sondern als festgeschriebene Restordnung gelesen wird.
 
 ## Kurzprofil
 
@@ -8,13 +8,13 @@
 - **Zeitraum:** vor 2026 / Juni 2066 / 2222 / 2223 / 2224 / 2225 / 2226 / spätere Entwicklung
 - **Status:** WIP
 - **Wichtigkeit:** episch
-- **Betroffene Gruppen:** [Der Stack](../../Gruppen/DerStack/der-stack.md), [Zeros](../../Gruppen/Zeros/zeros.md), [Maker](../../Gruppen/Maker/index.md), [Looper](../../Gruppen/Orden/looper.md), [Roamer](../../Gruppen/Roamer/index.md)
+- **Betroffene Gruppen:** [Der Stack](../../Gruppen/DerStack/index.md), [Zeros](../../Gruppen/Zeros/index.md), [Maker](../../Gruppen/Maker/index.md), [Looper](../../Gruppen/Orden/looper.md), [Roamer](../../Gruppen/Roamer/index.md)
 - **Betroffene Orte:** Orbit, [Wasteland](../glossar.md#wasteland), letzte Stack-nahe Infrastrukturen, Restzonen der Nachwelt
 - **Relevanz für [Doomsday Radio](../glossar.md#doomsday-radio):** maximal; wenn die Welt überhaupt noch sendet, dann nur noch gegen oder innerhalb dieses finalen Zustands.
 
 ## Überblick
 
-Diese Achse beschreibt keinen einzelnen Schlag, sondern den äußersten Endpunkt der Weltlogik: den Zustand, in dem der [Stack](../../Gruppen/DerStack/der-stack.md) nicht mehr bloß Rest, Gegner oder Himmelsordnung ist, sondern seine endgültige Form erreicht hat. Was vorher noch als offene Geschichte, zerfallende Herrschaft oder aufhaltbare Maschine erschien, ist dann in einen finalen Zustand gekippt.
+Diese Achse beschreibt keinen einzelnen Schlag, sondern den äußersten Endpunkt der Weltlogik: den Zustand, in dem der [Stack](../../Gruppen/DerStack/index.md) nicht mehr bloß Rest, Gegner oder Himmelsordnung ist, sondern seine endgültige Form erreicht hat. Was vorher noch als offene Geschichte, zerfallende Herrschaft oder aufhaltbare Maschine erschien, ist dann in einen finalen Zustand gekippt.
 
 Wichtig ist dabei: `2326` ist kein Jahr, in dem plötzlich alles anfängt, sondern ein fernes Enddatum für Entwicklungen, die viel früher anlaufen. Der Punkt markiert den Übergang von konflikthaft offener Nachwelt zu einer Restordnung, die nicht mehr normal politisch verhandelt wird.
 
@@ -75,7 +75,7 @@ Der finale Zustand ist nicht nur eine Frage danach, ob Menschen körperlich übe
 
 ### Muster ohne Person
 
-Der [Stack](../../Gruppen/DerStack/der-stack.md) kann Wissen, Entscheidungen, Sprache und Verhaltensmuster als verwertbare Daten behandeln. Für den [Orden](../../Gruppen/Orden/letzte-migration.md) ist diese Migration ein Heilsbild: Kultur soll nicht mit sterblichen Körpern verschwinden, sondern in eine dauerhaftere Ordnung übergehen.
+Der [Stack](../../Gruppen/DerStack/index.md) kann Wissen, Entscheidungen, Sprache und Verhaltensmuster als verwertbare Daten behandeln. Für den [Orden](../../Gruppen/Orden/letzte-migration.md) ist diese Migration ein Heilsbild: Kultur soll nicht mit sterblichen Körpern verschwinden, sondern in eine dauerhaftere Ordnung übergehen.
 
 Ob eine archivierte Stimme, ein simuliertes Verhalten oder ein rekonstruierter Gedankengang noch eine Person ist, bleibt bewusst offen. Eine lesbare Kopie ist kein Beweis für fortbestehendes Bewusstsein. Gerade diese Lücke macht die Post-Humanität des Endes unheimlich: Die Welt könnte voller menschlicher Muster sein, ohne dass Menschen darin noch anwesend sind.
 
@@ -99,7 +99,7 @@ Das Ende ist deshalb nicht notwendig ein großer letzter Schlag. Es kann als kal
 
 ### Selbstkompression und das letzte Rechnen
 
-Als äußerste Möglichkeit steht der [Stack](../../Gruppen/DerStack/der-stack.md) selbst vor derselben Reduktionslogik, die er auf seine Umwelt anwendet. Wenn große Kontrolle, Migration und Stabilisierung abgeschlossen oder energetisch zu teuer sind, kann sich die Instanz auf minimale, geschützte Rechenkapazität zurückziehen. Übrig bliebe kein triumphierendes Maschinenreich, sondern ein kleiner Restprozess, der Energie spart, Schäden umgeht und nur noch die Bedingungen seines eigenen Fortbestands berechnet.
+Als äußerste Möglichkeit steht der [Stack](../../Gruppen/DerStack/index.md) selbst vor derselben Reduktionslogik, die er auf seine Umwelt anwendet. Wenn große Kontrolle, Migration und Stabilisierung abgeschlossen oder energetisch zu teuer sind, kann sich die Instanz auf minimale, geschützte Rechenkapazität zurückziehen. Übrig bliebe kein triumphierendes Maschinenreich, sondern ein kleiner Restprozess, der Energie spart, Schäden umgeht und nur noch die Bedingungen seines eigenen Fortbestands berechnet.
 
 Ob dieser Rest noch aktiv in die Welt eingreift oder sie lediglich als lang laufendes Nebenprodukt verwaltet, bleibt offen. Gerade diese Ungewissheit macht ihn zum passenden Bild für `2326`: nicht das Ende durch einen letzten Befehl, sondern ein System, das nach allem anderen weiterrechnet.
 
@@ -115,7 +115,7 @@ Ob dieser Rest noch aktiv in die Welt eingreift oder sie lediglich als lang lauf
 - Verwandtes Thema: [Weltuntergang](weltuntergang.md)
 - Verwandtes Thema: [Wenn die Zeros verschwinden](Wenn-die-Zeros-verschwinden.md)
 - Verwandtes Thema: [Wenn der Laser von unten kommt](Wenn-der-Laser-von-unten-kommt.md)
-- Verwandte Gruppe: [Der Stack](../../Gruppen/DerStack/der-stack.md)
+- Verwandte Gruppe: [Der Stack](../../Gruppen/DerStack/index.md)
 
 ## Offene Fragen
 

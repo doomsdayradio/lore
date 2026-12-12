@@ -1,4 +1,4 @@
-# Der Zero-Leak
+# Der Zero-Leak (Timeline)
 
 Der Zero-Leak ist ein Staffel-1-Fall, in dem aus Namen plötzlich Sprengstoff wird. Er zieht die [Zeros](../glossar.md#zeros) aus glatter Oberfläche in schmutzige Sichtbarkeit.
 
@@ -8,7 +8,7 @@ Der Zero-Leak ist ein Staffel-1-Fall, in dem aus Namen plötzlich Sprengstoff wi
 - **Zeitraum:** vor 2026 / Juni 2066 / 2222 / 2223 / 2224 / 2225 / 2226 / spätere Entwicklung
 - **Status:** kanonisch
 - **Wichtigkeit:** hoch
-- **Betroffene Gruppen:** [Zeros](../../Gruppen/Zeros/zeros.md), [Hardliner](../../Gruppen/Roamer/hardliner.md), Unterweltakteure, [Hillbillys](../../Gruppen/Roamer/hillbillys.md)
+- **Betroffene Gruppen:** [Zeros](../../Gruppen/Zeros/index.md), [Hardliner](../../Gruppen/Roamer/hardliner.md), Unterweltakteure, [Hillbillys](../../Gruppen/Roamer/hillbillys.md)
 - **Betroffene Orte:** [Glaspforte](../../Orte/Handelsposten/Glaspforte.md), Unterweltmärkte, Wettrouten
 - **Relevanz für [Doomsday Radio](../glossar.md#doomsday-radio):** perfekter Staffel-1-Stoff zwischen Skandal, Namensmagie und Gewaltgerücht
 

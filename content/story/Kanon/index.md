@@ -9,7 +9,7 @@ Der Kanon bündelt den belastbaren Weltstand von **[Doomsday Radio](glossar.md#d
 - **Welt & Orte:** [../Orte/Handelsposten/index.md](../Orte/Handelsposten/index.md) · [../Orte/Zonen/index.md](../Orte/Zonen/index.md)
 - **Fraktionen:** [../Gruppen/index.md](../Gruppen/index.md)
 - **Radio:** [../Radio/index.md](../Radio/index.md) · [../Gruppen/DerStack/StackCast.md](../Gruppen/DerStack/StackCast.md)
-- **Tech & Infrastruktur:** [../Assets/Sateliten/index.md](../Assets/Sateliten/index.md) · [../Assets/Gegenstaende/index.md](../Assets/Gegenstaende/index.md)
+- **Tech & Infrastruktur:** [../Assets/Satelliten/index.md](../Assets/Satelliten/index.md) · [../Assets/Gegenstaende/index.md](../Assets/Gegenstaende/index.md)
 - **Stack-Randräume & Recht:** [../Orte/Zonen/index.md](../Orte/Zonen/index.md) · [../Orte/Handelsposten/The-Shop.md](../Orte/Handelsposten/The-Shop.md) · [Gesetze/index.md](Gesetze/index.md)
 - **Wissensdatenbank:** [Lore-Startseite](../../docs/story/lore/index.html)
 - **Laufender Kanon:** [Konflikte/index.md](Konflikte/index.md) · [Geschichten/index.md](Geschichten/index.md) · [Timeline/index.md](Timeline/index.md) · [Ziele/index.md](Ziele/index.md)
@@ -80,7 +80,7 @@ Die [Wasteland](glossar.md#wasteland) besteht aus Handelsknoten, Ruinenlandschaf
 - **[Handelsposten](glossar.md#handelsposten):** soziale und ökonomische Knoten mit Gerüchten, Märkten, Schutz und Verrat. Einstieg: [../Orte/Handelsposten/index.md](../Orte/Handelsposten/index.md)
 - **Zonen:** verseuchte, instabile oder strategisch wertvolle Räume mit Bergungs- und Sterberisiko. Einstieg: [../Orte/Zonen/index.md](../Orte/Zonen/index.md)
 - **Großräume:** makrogeografische Cluster aus Zonen, Handelsachsen und Einflussräumen. Einstieg: [../Orte/Zonen/Grossraeume.md](../Orte/Zonen/Grossraeume.md)
-- **Orbit- und Relaislogik:** unsichtbare, aber ständig wirksame Infrastruktur des [Stack](glossar.md#der-stack). Einstieg: [../Assets/Sateliten/index.md](../Assets/Sateliten/index.md)
+- **Orbit- und Relaislogik:** unsichtbare, aber ständig wirksame Infrastruktur des [Stack](glossar.md#der-stack). Einstieg: [../Assets/Satelliten/index.md](../Assets/Satelliten/index.md)
 - **Stack-Randräume:** seltene physische Schnittstellen wie [The Shop](glossar.md#the-shop) oder die [Gerichtskirche](glossar.md#gerichtskirche). Einstieg: [../Orte/Zonen/index.md](../Orte/Zonen/index.md)
 
 Für die große Übersichtskarte gilt kanonisch: **eine Koordinaten-Einheit entspricht 10 Kilometern Luftlinie**. Die Karte zeigt damit keinen kleinen Lokalraum, sondern einen weiten, bespielten Wasteland-Ausschnitt mit mehreren Biotopen, Handelsachsen und weit auseinanderliegenden Machtzonen.

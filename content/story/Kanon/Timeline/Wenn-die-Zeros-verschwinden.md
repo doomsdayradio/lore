@@ -8,15 +8,15 @@ Die Zeros sind für große Teile der Wasteland das überlebende Gesicht der alte
 - **Zeitraum:** vor 2026 / Juni 2066 / 2222 / 2223 / 2224 / 2225 / 2226 / spätere Entwicklung
 - **Status:** WIP
 - **Wichtigkeit:** episch
-- **Betroffene Gruppen:** [Zeros](../../Gruppen/Zeros/zeros.md), [Der Stack](../../Gruppen/DerStack/der-stack.md), [Looper](../../Gruppen/Orden/looper.md), [Maker](../../Gruppen/Maker/index.md)
+- **Betroffene Gruppen:** [Zeros](../../Gruppen/Zeros/index.md), [Der Stack](../../Gruppen/DerStack/index.md), [Looper](../../Gruppen/Orden/looper.md), [Maker](../../Gruppen/Maker/index.md)
 - **Betroffene Orte:** Zero-Enklaven, verdeckte Infrastrukturknoten, [The Shop](../../Orte/Handelsposten/The-Shop.md)
 - **Relevanz für Doomsday Radio:** Extrem hoch; das vollständige Ende der Zeros würde Handel, Killcoins, Energie, Feindbilder und Machtverhältnisse der ganzen Wasteland neu ordnen.
 
 ## Überblick
 
-Die [Zeros](../../Gruppen/Zeros/zeros.md) verdanken ihr Überleben einem stillen Arrangement mit dem [Stack](../../Gruppen/DerStack/der-stack.md): Sie bleiben unter der Eingriffsschwelle, liefern Energie, halten Infrastruktur und dienen als kontrollierbarer Machtblock gegen den Rest der Menschheit. Dieser **Sonderstatus hält lange** und prägt über große Strecken der Geschichte die Grundannahme, dass Zeros anders behandelt und vom Himmel eher geschont werden. Zugleich sind sie für viele Fraktionen mehr als nur Gegner - sie sind das **Feindbild**, an dem sich Wut, Moral und Überlebenswillen festmachen.
+Die [Zeros](../../Gruppen/Zeros/index.md) verdanken ihr Überleben einem stillen Arrangement mit dem [Stack](../../Gruppen/DerStack/index.md): Sie bleiben unter der Eingriffsschwelle, liefern Energie, halten Infrastruktur und dienen als kontrollierbarer Machtblock gegen den Rest der Menschheit. Dieser **Sonderstatus hält lange** und prägt über große Strecken der Geschichte die Grundannahme, dass Zeros anders behandelt und vom Himmel eher geschont werden. Zugleich sind sie für viele Fraktionen mehr als nur Gegner - sie sind das **Feindbild**, an dem sich Wut, Moral und Überlebenswillen festmachen.
 
-Die langfristige Gefahr liegt jedoch nicht nur in Zero-Hybris, sondern im **schleichend schwindenden Nutzen** ihrer Sonderrolle. Die [Zeros](../../Gruppen/Zeros/zeros.md) sind untereinander intrigant, verlassen sich aber darauf, dass der alte Deal mit dem Himmel weiter gilt. Der entscheidende Punkt ist deshalb nicht ein spätes Endspiel, sondern dass ihre Ausnahmestellung **früh politisch, juristisch und operativ angegriffen** werden kann, noch bevor sie als Machtblock wirklich zerfallen. Aus dieser Entwicklung wird nicht bloß eine Niederlage einzelner Häuser, sondern die offene Möglichkeit, dass die **Zeros als Gruppe später vollständig verschwinden**.
+Die langfristige Gefahr liegt jedoch nicht nur in Zero-Hybris, sondern im **schleichend schwindenden Nutzen** ihrer Sonderrolle. Die [Zeros](../../Gruppen/Zeros/index.md) sind untereinander intrigant, verlassen sich aber darauf, dass der alte Deal mit dem Himmel weiter gilt. Der entscheidende Punkt ist deshalb nicht ein spätes Endspiel, sondern dass ihre Ausnahmestellung **früh politisch, juristisch und operativ angegriffen** werden kann, noch bevor sie als Machtblock wirklich zerfallen. Aus dieser Entwicklung wird nicht bloß eine Niederlage einzelner Häuser, sondern die offene Möglichkeit, dass die **Zeros als Gruppe später vollständig verschwinden**.
 
 ## Zeitstufen
 
@@ -86,8 +86,8 @@ Mit dem Fall der letzten offenen Häuser endet die Zero-Ordnung als sichtbarer M
 
 ## Anschlussstellen
 
-- Verwandte Gruppe: [Zeros](../../Gruppen/Zeros/zeros.md)
-- Verwandte Gruppe: [Der Stack](../../Gruppen/DerStack/der-stack.md)
+- Verwandte Gruppe: [Zeros](../../Gruppen/Zeros/index.md)
+- Verwandte Gruppe: [Der Stack](../../Gruppen/DerStack/index.md)
 - Verwandte Gruppe: [Looper](../../Gruppen/Orden/looper.md)
 - Verwandte Gruppe: [Hillbillys](../../Gruppen/Roamer/hillbillys.md)
 - Verwandter Ort: [The Shop](../../Orte/Handelsposten/The-Shop.md)

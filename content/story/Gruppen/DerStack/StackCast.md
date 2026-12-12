@@ -81,7 +81,7 @@ Das erste richtet sich gegen Akkumulation, Konzentration und Bündelung von Mach
 ## Relevante Orte
 
 - [Der Stack](index.md)
-- [Satellitenlogik](../../Assets/Sateliten/index.md)
+- [Satellitenlogik](../../Assets/Satelliten/index.md)
 
 ## Beziehungen zu anderen Fraktionen
 
