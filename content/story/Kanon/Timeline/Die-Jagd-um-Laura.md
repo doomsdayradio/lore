@@ -1,4 +1,4 @@
-# Die Jagd um Laura
+# Die Jagd um Laura (Timeline)
 
 Die Jagd um Laura ist der erste große Radiogegenwartsfall, in dem Besitzlogik, Schutztrieb, Zero-Interessen und politischer Nachhall an einem einzigen lebenden Wesen kollidieren.
 
@@ -8,7 +8,7 @@ Die Jagd um Laura ist der erste große Radiogegenwartsfall, in dem Besitzlogik, 
 - **Zeitraum:** vor 2026 / Juni 2066 / 2222 / 2223 / 2224 / 2225 / 2226 / spätere Entwicklung
 - **Status:** kanonisch
 - **Wichtigkeit:** episch
-- **Betroffene Gruppen:** [Hardliner](../../Gruppen/Roamer/hardliner.md), [Zeros](../../Gruppen/Zeros/zeros.md), [Maker](../../Gruppen/Maker/index.md), [Der Orden](../../Gruppen/Orden/index.md), [Geocacher](../../Gruppen/Roamer/geocacher.md)
+- **Betroffene Gruppen:** [Hardliner](../../Gruppen/Roamer/hardliner.md), [Zeros](../../Gruppen/Zeros/index.md), [Maker](../../Gruppen/Maker/index.md), [Der Orden](../../Gruppen/Orden/index.md), [Geocacher](../../Gruppen/Roamer/geocacher.md)
 - **Betroffene Orte:** [Wasteland](../glossar.md#wasteland), [Gerichtskirche](../../Orte/Zonen/Gerichtskirche.md), Zero-nahe Anlagen, Wander- und Jagdrouten
 - **Relevanz für [Doomsday Radio](../glossar.md#doomsday-radio):** perfekter Senderstoff zwischen News, Gerücht, Interview, Mythos und politischem Fallout
 

@@ -15,7 +15,6 @@ Die Radiostation bündelt die beiden wichtigsten Stimmen im Äther der [Wastelan
 - **Dispatcher und menschliche Stimmen:** [../Charaktere/index.md](../Charaktere/index.md) und [../Gruppen/Maker/doomsday-dispatcher.md](../Gruppen/Maker/doomsday-dispatcher.md)
 - **Programm und wiederkehrende Slots:** [programm.md](programm.md)
 - **Tagesdestillat als Podcast (Doomsday Dispatch):** [podcast.md](podcast.md)
-- **Redaktionsworkflow:** [redaktionsworkflow.md](redaktionsworkflow.md)
 - **Geschichten im Radio:** [Die-Jagd-um-Laura/index.md](Die-Jagd-um-Laura/index.md)
 - **Radio-Bots und modulare Segmente:** [Bots/index.md](Bots/index.md)
 - **Musik, Bands und Kataloglogik:** [Bands/index.md](Bands/index.md) und [../Orte/Sonstiges/Stranded-Stranglers.md](../Orte/Sonstiges/Stranded-Stranglers.md)

@@ -385,14 +385,15 @@
       "name": "Satelliten",
       "story_file": "Assets/Sateliten/index.md",
       "file": "content/story/Assets/Sateliten/index.jpg",
-      "status": "skipped_exists"
+      "status": "skipped_invalid_story_file",
+      "error": "story_file not found: Assets/Sateliten/index.md"
     },
     {
       "type": "assets",
       "id": "starlink-relais",
       "name": "Starlink-Relais",
       "story_file": "Assets/Sateliten/Starlink-Relais.md",
-      "file": "content/story/Assets/Sateliten/Starlink-Relais.jpg",
+      "file": "content/story/Assets/Satelliten/Starlink-Relais.jpg",
       "status": "skipped_exists"
     },
     {
@@ -400,7 +401,7 @@
       "id": "orbital-laserplattformen",
       "name": "Orbital-Laserplattformen",
       "story_file": "Assets/Sateliten/Orbital-Laserplattformen.md",
-      "file": "content/story/Assets/Sateliten/Orbital-Laserplattformen.jpg",
+      "file": "content/story/Assets/Satelliten/Orbital-Laserplattformen.jpg",
       "status": "skipped_exists"
     },
     {
@@ -408,7 +409,7 @@
       "id": "orbitale-nukleartraeger",
       "name": "Orbitale Nuklearträger",
       "story_file": "Assets/Sateliten/Orbitale-Nukleartraeger.md",
-      "file": "content/story/Assets/Sateliten/Orbitale-Nukleartraeger.jpg",
+      "file": "content/story/Assets/Satelliten/Orbitale-Nukleartraeger.jpg",
       "status": "skipped_exists"
     },
     {
@@ -416,7 +417,7 @@
       "id": "aufklaerungs-satelliten",
       "name": "Aufklärungs-Satelliten",
       "story_file": "Assets/Sateliten/Aufklaerungs-Satelliten.md",
-      "file": "content/story/Assets/Sateliten/Aufklaerungs-Satelliten.jpg",
+      "file": "content/story/Assets/Satelliten/Aufklaerungs-Satelliten.jpg",
       "status": "skipped_exists"
     },
     {
@@ -424,7 +425,7 @@
       "id": "messstationen-wetter-umwelt",
       "name": "Messstationen (Wetter/Umwelt)",
       "story_file": "Assets/Sateliten/Messstationen-Wetter-Umwelt.md",
-      "file": "content/story/Assets/Sateliten/Messstationen-Wetter-Umwelt.jpg",
+      "file": "content/story/Assets/Satelliten/Messstationen-Wetter-Umwelt.jpg",
       "status": "skipped_exists"
     },
     {

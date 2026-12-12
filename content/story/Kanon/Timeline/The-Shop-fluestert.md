@@ -1,4 +1,4 @@
-# The Shop flüstert
+# The Shop flüstert (Timeline)
 
 The Shop flüstert ist ein Staffel-1-Anomaliefall, in dem ein Relaisknoten für kurze Zeit rohen Altwelt-Stoff ausspuckt und damit die Frage nach dem Ursprung des [Stacks](../glossar.md#der-stack) wieder aufreißt.
 
@@ -8,7 +8,7 @@ The Shop flüstert ist ein Staffel-1-Anomaliefall, in dem ein Relaisknoten für 
 - **Zeitraum:** vor 2026 / Juni 2066 / 2222 / 2223 / 2224 / 2225 / 2226 / spätere Entwicklung
 - **Status:** kanonisch
 - **Wichtigkeit:** hoch
-- **Betroffene Gruppen:** [Magier](../glossar.md#magier), [Zeros](../../Gruppen/Zeros/zeros.md), [Der Stack](../../Gruppen/DerStack/der-stack.md), Informationshändler
+- **Betroffene Gruppen:** [Magier](../glossar.md#magier), [Zeros](../../Gruppen/Zeros/index.md), [Der Stack](../../Gruppen/DerStack/index.md), Informationshändler
 - **Betroffene Orte:** [The Shop](../../Orte/Handelsposten/The-Shop.md), Relais 7, Datenmärkte
 - **Relevanz für [Doomsday Radio](../glossar.md#doomsday-radio):** idealer Staffel-1-Stoff aus Codefetzen, Ursprungsangst und heißem Datenhandel
 

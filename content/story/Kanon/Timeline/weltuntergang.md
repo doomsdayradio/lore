@@ -8,7 +8,7 @@ Der Weltuntergang ist kein einzelner Einschlag, sondern der Name für die KI-get
 - **Zeitraum:** vor 2026 / Juni 2066 / 2222 / 2223 / 2224 / 2225 / 2226 / spätere Entwicklung
 - **Status:** kanonisch
 - **Wichtigkeit:** episch
-- **Betroffene Gruppen:** [Der Stack](../../Gruppen/DerStack/der-stack.md), [Zeros](../../Gruppen/Zeros/zeros.md), [Maker](../../Gruppen/Maker/index.md), [Der Orden](../../Gruppen/Orden/index.md), [Roamer](../../Gruppen/Roamer/index.md)
+- **Betroffene Gruppen:** [Der Stack](../../Gruppen/DerStack/index.md), [Zeros](../../Gruppen/Zeros/index.md), [Maker](../../Gruppen/Maker/index.md), [Der Orden](../../Gruppen/Orden/index.md), [Roamer](../../Gruppen/Roamer/index.md)
 - **Betroffene Orte:** [Wasteland](../glossar.md#wasteland), Orbit, globale Infrastruktur, zerfallene Städte
 - **Relevanz für [Doomsday Radio](../glossar.md#doomsday-radio):** Grundmythos und Referenzrahmen fast jeder Nachricht, jedes Gerüchts und jeder politischen Deutung.
 
@@ -108,8 +108,8 @@ Der Szenario-Katalog dient dazu, Eskalationsmuster zu benennen, narrative Trigge
 
 - Verwandtes Thema: [Wenn der Laser von unten kommt](Wenn-der-Laser-von-unten-kommt.md)
 - Verwandtes Thema: [Wenn die Zeros verschwinden](Wenn-die-Zeros-verschwinden.md)
-- Verwandte Gruppe: [Der Stack](../../Gruppen/DerStack/der-stack.md)
-- Verwandte Gruppe: [Zeros](../../Gruppen/Zeros/zeros.md)
+- Verwandte Gruppe: [Der Stack](../../Gruppen/DerStack/index.md)
+- Verwandte Gruppe: [Zeros](../../Gruppen/Zeros/index.md)
 - Verwandter Ort: [Wasteland](../glossar.md#wasteland)
 
 ## Offene Fragen

@@ -14,7 +14,7 @@ Die Gruppe tritt selten als klassische Band auf. Meist wirkt sie eher wie ein ko
 
 ## Rolle im Sendekanon
 
-Nullprozession läuft vor allem in späten Sponsorfenstern, bei [gesponserten Beiträgen](../technik-pipeline-und-finanzierung.md) des Ordens und in Nachtstrecken, in denen [Doomsday Radio](../../Kanon/glossar.md#doomsday-radio) zwischen Liturgie, Klubnacht und Propaganda bewusst unscharf wird.
+Nullprozession läuft vor allem in späten Sponsorfenstern, bei gesponserten Beiträgen des Ordens und in Nachtstrecken, in denen [Doomsday Radio](../../Kanon/glossar.md#doomsday-radio) zwischen Liturgie, Klubnacht und Propaganda bewusst unscharf wird.
 
 Im Katalog von [Stranded Stranglers](../../Kanon/glossar.md#stranded-stranglers) gilt die Gruppe als Grenzfall: zu kultisch für Mainstream-Rotation, aber zu markant und eigen, um ignoriert zu werden. Gerade deshalb funktionieren ihre Tracks im Radio. Man erkennt sie nach wenigen Sekunden.
 

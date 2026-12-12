@@ -11,7 +11,7 @@ Literarische Fassungen dürfen Perspektive, Rhythmus, Atmosphäre und subjektive
 
 ## Vorlage
 
-- [Vorlage für Romanerzählungen](Vorlage-Romanerzaehlung.md)
+- Vorlage für Romanerzählungen
 
 ## Erzählungen
 

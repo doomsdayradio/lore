@@ -6,7 +6,7 @@ Die Assets sind die physischen und funktionalen Schauplätze der Welt: Orte, Inf
 
 - [Handelsposten](../Kanon/glossar.md#handelsposten) - Marktknoten, Rohstofffluss und Verteilungslogik.
 - [Zonen](../Orte/Zonen/index.md) - Verseuchte Gebiete, Risiken, Bergungsräume und ihre Großraum-Cluster.
-- [Satelliten](Sateliten/index.md) - Orbitalschicht, Reichweite und Eingriffsdrohung.
+- [Satelliten](Satelliten/index.md) - Orbitalschicht, Reichweite und Eingriffsdrohung.
 - [Gegenstände](Gegenstaende/index.md) - Währungen, Werkzeuge und portable Macht.
 - [Alltag & Hygiene](Alltag/index.md) - Schlafen, Waschen, Wärme, Müll, Menstruation und die banale Logistik des Überlebens.
 - [Arbeit & Handwerk](Arbeit/index.md) - Werkplätze für Flicken, Gerben, Schmieden, Brennen, Trocknen und harte Improvisation.

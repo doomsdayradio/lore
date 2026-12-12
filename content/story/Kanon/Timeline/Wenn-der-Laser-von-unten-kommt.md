@@ -8,13 +8,13 @@ Ein Zukunftsthema der Wasteland: Zum ersten Mal zieht ein Laserschuss nicht aus 
 - **Zeitraum:** vor 2026 / Juni 2066 / 2222 / 2223 / 2224 / 2225 / 2226 / spätere Entwicklung
 - **Status:** umstritten
 - **Wichtigkeit:** episch
-- **Betroffene Gruppen:** [Der Stack](../../Gruppen/DerStack/der-stack.md), [Hillbillys](../../Gruppen/Roamer/hillbillys.md), [Maker](../../Gruppen/Maker/index.md), [Looper](../../Gruppen/Orden/looper.md), [Zeros](../../Gruppen/Zeros/zeros.md), [Hardliner](../../Gruppen/Roamer/hardliner.md)
+- **Betroffene Gruppen:** [Der Stack](../../Gruppen/DerStack/index.md), [Hillbillys](../../Gruppen/Roamer/hillbillys.md), [Maker](../../Gruppen/Maker/index.md), [Looper](../../Gruppen/Orden/looper.md), [Zeros](../../Gruppen/Zeros/index.md), [Hardliner](../../Gruppen/Roamer/hardliner.md)
 - **Betroffene Orte:** [Nullbahn-Korridor](../../Orte/Zonen/Nullbahn-Korridor.md), Hillbilly-Reviere, orbitnahe Bergungszonen
 - **Relevanz für Doomsday Radio:** Extrem hoher Nachrichtenwert; ein Laserschuss aus Bodennähe wäre sofort Weltereignis, Gerücht und Paniksignal zugleich.
 
 ## Überblick
 
-Die Grundidee ist so größenwahnsinnig, dass sie in der Wasteland lange als unmöglich gilt: Ein gemischtes **Geheimteam** aus [Makern](../../Gruppen/Maker/index.md), [Loopern](../../Gruppen/Orden/looper.md) und einem [Zero](../../Gruppen/Zeros/zeros.md)-Aussteiger schafft es, einen alten **Laser-Satelliten** aus dem Orbit zu holen, ohne dass der Stack den Vorgang rechtzeitig als unmittelbare Eskalation auswertet. Genau diese Kombination macht das Projekt plausibel: Zero-Wissen über Altinfrastruktur, Maker-Improvisation bei Bergung und Reaktivierung, dazu Looper-Kompetenz an den falschen Stellen der Freigabelogik. Mit enormem technischem Wissen, improvisierter Bergung und einer absurden Menge Energie wird das Ding nicht nur gesichert, sondern teilweise wieder in Betrieb genommen.
+Die Grundidee ist so größenwahnsinnig, dass sie in der Wasteland lange als unmöglich gilt: Ein gemischtes **Geheimteam** aus [Makern](../../Gruppen/Maker/index.md), [Loopern](../../Gruppen/Orden/looper.md) und einem [Zero](../../Gruppen/Zeros/index.md)-Aussteiger schafft es, einen alten **Laser-Satelliten** aus dem Orbit zu holen, ohne dass der Stack den Vorgang rechtzeitig als unmittelbare Eskalation auswertet. Genau diese Kombination macht das Projekt plausibel: Zero-Wissen über Altinfrastruktur, Maker-Improvisation bei Bergung und Reaktivierung, dazu Looper-Kompetenz an den falschen Stellen der Freigabelogik. Mit enormem technischem Wissen, improvisierter Bergung und einer absurden Menge Energie wird das Ding nicht nur gesichert, sondern teilweise wieder in Betrieb genommen.
 
 Die Existenz des Projekts fällt der Welt nicht erst im Endspiel auf, sondern schon, als erste falsche Energiebewegungen, Bergungsreste und ein unnatürlicher Flachschuss den Funkraum erreichen. Statt des gewohnten orbitalen Lichtschnitts taucht plötzlich die Möglichkeit eines Strahls auf, der **nicht aus dem Himmel kommt**. Genau dieser Bruch macht den Vorfall sofort kanonisch bedeutsam: Er beweist, dass Stack-Waffentechnik nicht mehr ausschließlich von oben nach unten wirken muss.
 
@@ -89,7 +89,7 @@ Spätere Akteure entwickeln daraus die Idee eines **Aufwärts-Schusses**: vom Bo
 
 ## Anschlussstellen
 
-- Verwandte Gruppe: [Der Stack](../../Gruppen/DerStack/der-stack.md)
+- Verwandte Gruppe: [Der Stack](../../Gruppen/DerStack/index.md)
 - Verwandte Gruppe: [Hillbillys](../../Gruppen/Roamer/hillbillys.md)
 - Verwandtes Thema: [Weltuntergang](weltuntergang.md)
 - Verwandter Ort: [Nullbahn-Korridor](../../Orte/Zonen/Nullbahn-Korridor.md)

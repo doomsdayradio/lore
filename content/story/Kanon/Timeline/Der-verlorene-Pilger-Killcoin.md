@@ -1,4 +1,4 @@
-# Der verlorene Pilger-Killcoin
+# Der verlorene Pilger-Killcoin (Timeline)
 
 Der verlorene Pilger-Killcoin ist ein Staffel-1-Gerücht mit harter Zugkraft: Coin-Mythos, Strahlenkrankheit und Suchbewegung greifen hier früh ineinander.
 
@@ -8,7 +8,7 @@ Der verlorene Pilger-Killcoin ist ein Staffel-1-Gerücht mit harter Zugkraft: Co
 - **Zeitraum:** vor 2026 / Juni 2066 / 2222 / 2223 / 2224 / 2225 / 2226 / spätere Entwicklung
 - **Status:** kanonisch
 - **Wichtigkeit:** hoch
-- **Betroffene Gruppen:** [Orden](../../Gruppen/Orden/index.md), [Geocacher](../../Gruppen/Roamer/geocacher.md), [Zeros](../../Gruppen/Zeros/zeros.md)
+- **Betroffene Gruppen:** [Orden](../../Gruppen/Orden/index.md), [Geocacher](../../Gruppen/Roamer/geocacher.md), [Zeros](../../Gruppen/Zeros/index.md)
 - **Betroffene Orte:** [Pilgerrast](../../Orte/Handelsposten/Pilgerrast.md), [Verseuchte Zonen](../../Orte/Zonen/Verseuchte-Zonen.md)
 - **Relevanz für [Doomsday Radio](../glossar.md#doomsday-radio):** idealer Staffel-1-Stoff aus Heiligkeit, Profitgier und tödlicher Fehlannahme
 

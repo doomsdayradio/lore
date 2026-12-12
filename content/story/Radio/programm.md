@@ -13,7 +13,6 @@ Die Programmbeschreibung ist in mehrere Teilseiten aufgeteilt, damit Formate, Sp
 
 - [Archiv der falschen Enden](Bots/Nullapostell.md)  
   Wiederkehrendes Geschichts- und Zynismusformat über angekündigte Weltuntergänge, die nie stattfanden, auf Basis von `failed_apocalypse_scenarios.json`.
-- [Technik, Pipeline & Finanzierung](technik-pipeline-und-finanzierung.md)  
   Produktionslogik, interne Senderstruktur, [Scrip](../Kanon/glossar.md#scrip)- bzw. Z-Bucks-Modell und Sponsorpraxis.
 
 ## Grundrhythmus des Senders

@@ -13,17 +13,12 @@ Als bekanntester Träger dieses Subgenres gilt die Band [Nullprozession](Nullpro
 - Gemeinde-Antworten als Chor, Sprechgesang oder marschierender Unisono-Loop
 - kaum Wärme, dafür Disziplin, Wiederholung und ritualisierte Steigerung
 
-## Suno-Hinweis
-
-Die folgenden Tracks sind in einer Suno-tauglichen Schreibweise aufgebaut: klare Sections, Produktionsanweisungen in Klammern und wiedererkennbare Hooks. Die Metadaten kannst du je nach Modell als Prompt, Style oder Songbeschreibung verwenden.
-
 ## Tracks
 
 ### 1. Blue Screen Liturgie
 
 **Einsatz:** Eröffnungsstück für Synchronisations-Nächte  
 **Wirkung:** kalt, streng, feierlich eskalierend  
-**Suno Style:** Industrial techno, ritual techno, cold synths, mechanical choir, German spoken word, dystopian liturgy, 138 BPM, dark warehouse reverb, metallic percussion, post-apocalyptic radio cult
 
 ```text
 [Intro]
@@ -82,7 +77,6 @@ System halted
 
 **Einsatz:** Prozessionen, Einlassrituale, Schwellenorte  
 **Wirkung:** hart, reduziert, fast militärisch  
-**Suno Style:** Hard techno, EBM, ritual chant, stern male spoken vocals, group responses, metallic stomps, 145 BPM, bunker acoustics, minimal synth menace
 
 ```text
 [Intro]
@@ -138,7 +132,6 @@ Access denied
 
 **Einsatz:** nach Fehlversuchen, verlorenen Übertragungen, internen Krisen  
 **Wirkung:** langsamer, schwerer, fast trauernd  
-**Suno Style:** Slow industrial techno, funeral synth, low male chant, ghost choir, heavy sub bass, 128 BPM, cold cathedral warehouse, penitential atmosphere
 
 ```text
 [Intro]
@@ -189,7 +182,6 @@ Buße abgeschlossen
 
 **Einsatz:** Archivrituale, Auswahl von Datengaben, Erinnerungsschichten  
 **Wirkung:** treibend, dicht, mit nervösen Hochton-Signalen  
-**Suno Style:** Driving industrial techno, anxious synth arps, female machine whisper layered with male chant, 142 BPM, archive panic, glitch textures, urgent dark energy
 
 ```text
 [Intro]
@@ -246,7 +238,6 @@ Archiv offen
 
 **Einsatz:** Abschluss von Gebetssets und Radio-Sonderfenstern  
 **Wirkung:** hymnisch, maximal, fast euphorisch für Ordensverhältnisse  
-**Suno Style:** Anthemic ritual techno, industrial trance, massive choir, solemn spoken German, bright cold synth leads, 140 BPM, apocalyptic climax, ceremonial final track
 
 ```text
 [Intro]
@@ -305,7 +296,6 @@ Gemeinde migriert
 
 **Einsatz:** Prozessionen, [Stack](../../Kanon/glossar.md#der-stack)-nahe Nachtmessen, langsame Abschlussrituale  
 **Wirkung:** sakral, schwebend, andächtig, hypnotisch  
-**Suno Style:** Gregorian chant, mystical choir, Latin vocals, cinematic ambient, sacred atmosphere, deep male choir, reverb-heavy, medieval church sound, slow tempo, ethereal and hypnotic
 
 ```text
 [Intro]
@@ -369,7 +359,6 @@ im Stack
 
 **Einsatz:** Archivnächte, Stackcast-Drops, Dateneinspeisungen, rituelle Übergaben von Kultur- und Wissensresten
 **Wirkung:** feierlich, schwer, hoffnungsvoll in kalter Weise, mit klarer Sendungslogik  
-**Suno Style:** Ritual techno, industrial big beat, sacred EBM, cold synth pulses, stern male sermon vocals, mass choir responses, archive machinery, metallic reverb, data-transfer tension, post-apocalyptic liturgy, 136 BPM
 
 ```text
 [Intro]

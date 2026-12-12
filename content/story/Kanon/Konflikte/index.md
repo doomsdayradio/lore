@@ -6,7 +6,7 @@ Konfliktdateien beschreiben **Konfliktmuster und Zuspitzungslogiken**, nicht das
 
 ## Konflikte
 
-- [Standardprofil für Konflikte](Standardprofil.md) - verbindliche Struktur für Ereignis- und Konfliktdateien.
+- Standardprofil für Konflikte - verbindliche Struktur für Ereignis- und Konfliktdateien.
 - [Wenn ein echtes Tier auftaucht](Wenn-ein-echtes-Tier-auftaucht.md) - Konfliktmuster für Vorwelt-Nutztiere als Besitz-, Mythos- und Jagdstoff.
 
 ## Konkrete Fälle

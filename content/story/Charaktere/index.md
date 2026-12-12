@@ -6,7 +6,7 @@ Die früher ausgelagerten Dispatcher-Profile aus dem Radiostationsbereich sind i
 
 ## Standardprofil
 
-Siehe auch die ausführliche Vorlage: [Standardprofil.md](Standardprofil.md)
+Siehe auch die ausführliche Vorlage (Standardprofil).
 
 Alle Figuren in diesem Ordner folgen demselben Kernschema:
 

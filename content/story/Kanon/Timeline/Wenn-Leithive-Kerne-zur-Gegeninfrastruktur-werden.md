@@ -8,7 +8,7 @@ Leithive-Kerne sind zunächst nur summende Technikbiotope. In späteren Entwickl
 - **Zeitraum:** vor 2026 / Juni 2066 / 2222 / 2223 / 2224 / 2225 / 2226 / spätere Entwicklung
 - **Status:** WIP
 - **Wichtigkeit:** mittel
-- **Betroffene Gruppen:** [Der Stack](../../Gruppen/DerStack/der-stack.md), [Maker](../../Gruppen/Maker/index.md), [Magier](../../Gruppen/Maker/magier.md), [Geocacher](../../Gruppen/Roamer/geocacher.md)
+- **Betroffene Gruppen:** [Der Stack](../../Gruppen/DerStack/index.md), [Maker](../../Gruppen/Maker/index.md), [Magier](../../Gruppen/Maker/magier.md), [Geocacher](../../Gruppen/Roamer/geocacher.md)
 - **Betroffene Orte:** [Leithive-Kern](../../Orte/Zonen/Leithive-Kern.md), [Kabelwald](../../Orte/Zonen/Kabelwald.md), [Nullbahn-Korridor](../../Orte/Zonen/Nullbahn-Korridor.md)
 - **Relevanz für Doomsday Radio:** Hoher Nachrichten- und Gerüchtewert; jeder Hinweis, dass der Stack selbst an chaotischer Restinfrastruktur scheitern könnte, wäre weltanschaulich explosiv.
 
@@ -83,7 +83,7 @@ Aus lokaler Anomalie wird ein echter Gegenpol: keine Zivilisation, aber eine leb
 
 - Verwandter Ort: [Leithive-Kern](../../Orte/Zonen/Leithive-Kern.md)
 - Verwandte Fauna: [Drahtwespen](../../Assets/Tiere/Drahtwespen.md)
-- Verwandte Gruppe: [Der Stack](../../Gruppen/DerStack/der-stack.md)
+- Verwandte Gruppe: [Der Stack](../../Gruppen/DerStack/index.md)
 - Verwandte Gruppe: [Maker](../../Gruppen/Maker/index.md)
 - Verwandter Ort: [Nullbahn-Korridor](../../Orte/Zonen/Nullbahn-Korridor.md)
 

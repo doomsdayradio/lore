@@ -78,6 +78,12 @@ jobs:
           fi
           python build_lore_html.py --output dist
 
+      - name: Write redirect stubs for moved pages
+        run: python scripts/write-redirect-stubs.py dist
+
+      - name: Validate public lore export
+        run: python scripts/validate-lore.py dist/data/lore.json
+
       - name: Validate public design contract
         run: python tools/validate_public_design.py --docs-root dist --canonical-stylesheet design-system.css
 

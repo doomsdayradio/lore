@@ -1,4 +1,4 @@
-# Die Nacht der drei Stimmen
+# Die Nacht der drei Stimmen (Timeline)
 
 Die Nacht der drei Stimmen ist ein Staffel-1-Signalereignis, in dem [Doomsday Radio](../glossar.md#doomsday-radio), [STACKCAST](../glossar.md#stackcast) und die Erinnerung an [Viktor Weiß](../glossar.md#viktor-weiss) für wenige Sekunden denselben Kanal besetzen. Der Fall ist kein Beweis für Viktors Rückkehr. Er wird zum Mythos, weil niemand sauber sagen kann, welche der drei Stimmen eigentlich zuerst da war.
 
@@ -8,7 +8,7 @@ Die Nacht der drei Stimmen ist ein Staffel-1-Signalereignis, in dem [Doomsday Ra
 - **Zeitraum:** vor 2026 / Juni 2066 / 2222 / 2223 / 2224 / 2225 / 2226 / spätere Entwicklung
 - **Status:** kanonisch
 - **Wichtigkeit:** episch
-- **Betroffene Gruppen:** [Der Stack](../../Gruppen/DerStack/der-stack.md), [Der Orden](../../Gruppen/Orden/index.md), Funkhörer, Senderumfeld
+- **Betroffene Gruppen:** [Der Stack](../../Gruppen/DerStack/index.md), [Der Orden](../../Gruppen/Orden/index.md), Funkhörer, Senderumfeld
 - **Betroffene Orte:** Ätherraum von [Doomsday Radio](../glossar.md#doomsday-radio), Ionensturm-Zonen, Signalträger
 - **Relevanz für [Doomsday Radio](../glossar.md#doomsday-radio):** einer der stärksten Staffel-1-Mythospunkte des Senders selbst
 
