@@ -28,15 +28,6 @@ Die beiden Stimmen sind kein Liebesduett. Buttercup ist die Einladung des Clans,
 
 **Songkern:** Buttercup lockt einen Fremden freundlich ans Feuer. The Bone Orchard singt darunter die Wahrheit: Der Sumpf kennt jeden Namen, die Stege führen nicht zuverlässig zurück, und aus Gastfreundschaft wird Besitz.
 
-## Suno Style Prompt
-
-```text
-Genre: redneck swamp honky-tonk / southern gothic party rock, warm female lead vocal first
-Exclude: glossy pop, EDM, trap, metalcore, clean country polish
-Instruments: dirty front-center banjo; warm maternal female lead; deep male backing hollers; stomping drums; washboard, bottles, chains and cowbell; rough family choir
-Tags: 104 BPM; foot-stomping; female lead first; male call and response; moonshine hoedown; catchy AABB rhymes; light mood, evil lyrics; sudden sinister breakdown; swamp fog FX
-```
-
 ## Lyrics
 
 ```text

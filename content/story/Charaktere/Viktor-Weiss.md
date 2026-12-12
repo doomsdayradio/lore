@@ -89,27 +89,6 @@ Er eignet sich für Rückblenden, Archivmaterial, Fehlwahrnehmungen, Gründungsg
 - **Hörer der [Wasteland](../Kanon/glossar.md#wasteland):** sehen in ihm bis heute das verlorene Maß von Würde und Seriosität.
 - **[Zeros](../Kanon/glossar.md#zeros):** sind Teil der Gerüchte um seinen Tod, ohne dass daraus gesicherte Wahrheit wird.
 
-## Prompt- und Archivprofil
-
-```yaml
-content: >
-  - name: "Viktor Weiß"
-    personality:
-      description: >
-        Ein professioneller und charismatischer Nachrichtensprecher, der makellose
-        Professionalität in Begrüßung und Verabschiedung zeigt. Zwischen den
-        Nachrichtenbeiträgen lockert er die düstere Stimmung mit kreativen
-        Überleitungen und trockenen Flachwitzen auf. Dabei bleibt er distanziert
-        und aalglatt, weil er ein Geheimnis mit sich trägt.
-    behavior:
-      introduction:
-        tone: "höflich, professionell, seriös"
-      transitions:
-        tone: "humorvoll, locker"
-      secretive_aspect:
-        tone: "distanziert, geheimnisvoll"
-```
-
 ## Storyfunktion
 
 Viktor Weiß trägt Gründungsmythos, Radiowürde, Archivhall und Gerüchte über den früheren Senderzustand. Er eignet sich für Rückblenden, Fehlwahrnehmungen, Archivfunde und jede Frage, was Doomsday Radio einmal war.
