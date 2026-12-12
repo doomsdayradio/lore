@@ -46,6 +46,7 @@ Links zu den Stellen, an denen die Figur bislang vor allem beschrieben oder eing
 - [Mara Veit / Die Leerrückkehrerin](Mara-Veit.md) - einmalige Rückkehrfigur aus der Mahlwüste mit Funkstörungen in ihrer Nähe.
 - [Bolzen Branko / Chicken Bob](Bolzen-Branko.md) - Hardliner, dessen Schutz für Laura im Laura-Fall in einen Schlag gegen die Zeros kippt.
 - [Noah Krell / Krellsturm](Noah-Krell.md) - kalt-präziser Magier, der Laura als lebenden Schlüssel jagt.
+- [Kanister-Käthe](Kanister-Kaethe.md) - ehemalige Geocacher-Killerin, dritte Stimme der Morning Show, handelt mit Routen und Informationen.
 
 ## Kontext
 
