@@ -1,20 +1,13 @@
-# Kanister-Käthe – Charakterentwurf (Fassung 3)
+# Kanister-Käthe
 
 ![Kanister-Käthe](Kanister-Kaethe.png)
-
-> ENTWURF, nicht öffentlich. Gehört zum Umsetzungsprojekt Morning Show (`notes/TODO/morning-show.md`). Nach Freigabe wird das Profil nach `content/story/Charaktere/Kanister-Kaethe.md` übernommen.
->
-> **Von Manuel festgelegt:** Käthe war Killerin bei den Geocachern und ist ausgestiegen. Sie nutzt ihre Netzwerke für Handel und Information. Als Grund kommt in Frage, dass sie etwas tun wollte, das der Menschheit beim Gewinnen hilft, und Töten im Auftrag gehört idealistisch nicht dazu.
-> Außerdem von Manuel: Käthe ist immer professionell. Bei Killcoins lehnt sie halbwegs professionell ab und redet den Leuten ins Gewissen, sich davon fernzuhalten. Die Wut kann sie nicht ganz unterdrücken, ohne auszurasten. Mad Dog und Rasti reagieren darauf.
-> **Alles andere ist Vorschlag** und im Text mit *(Vorschlag)* markiert oder unter „Offene Punkte“ aufgeführt.
 
 ## Kurzprofil
 
 - **Name:** Käthe
 - **Alias / Rufname:** Kanister-Käthe, die Frühschicht
-- **Alter:** offen
 - **Rolle:** Dritte Moderatorin der Morning Show „Guten Morgen, Doomsday“, Stimme des Schwarzen Bretts
-- **Zugehörigkeit:** ehemals [Geocacher](../Gruppen/Roamer/geocacher.md) ([Roamer](../Gruppen/Roamer/index.md)), ausgestiegen. Kein Handelsposten als Heimat festgelegt.
+- **Zugehörigkeit:** ehemals [Geocacher](../Gruppen/Roamer/geocacher.md) ([Roamer](../Gruppen/Roamer/index.md)), ausgestiegen. Keinem Handelsposten fest zugeordnet.
 - **Status:** aktiv, die Erste im Sender, die morgens wach ist
 
 ## Auftreten
@@ -31,7 +24,7 @@ Für sie hat alles einen Kurs: ein Liter Wasser, ein Gerücht, ein Gefallen, ein
 
 ### Die Fassade
 
-Sie bleibt professionell, in jeder Lage und zu jedem Gast. Nichts beeindruckt sie. Mad Dogs Krawall quittiert sie mit einem Wort, meist einer Zahl. Rastis Abschweifungen stoppt sie mit der Uhr: „Vier Minuten. Das war ein Lötkolben, kein Roman.“ Sie führt Buch über Rastis Tangenten und nimmt stille Wetten darauf an. *(Vorschlag)*
+Sie bleibt professionell, in jeder Lage und zu jedem Gast. Nichts beeindruckt sie. Mad Dogs Krawall quittiert sie mit einem Wort, meist einer Zahl. Rastis Abschweifungen stoppt sie mit der Uhr: „Vier Minuten. Das war ein Lötkolben, kein Roman.“ Sie führt Buch über Rastis Tangenten und nimmt stille Wetten darauf an.
 
 ### Der wunde Punkt
 
@@ -39,15 +32,15 @@ Killcoins lehnt sie ab, auch auf Sendung. Sie bleibt dabei professionell: Sie ni
 
 Die Wut kann sie dabei nicht ganz unterdrücken. Sie schreit nie, aber die Stimme wird härter, die Sätze kürzer, die Pausen fehlen. Manchmal bricht ein Satz zu früh ab. Sie fängt sich meist nach einem oder zwei Sätzen wieder.
 
-Mad Dog und Rasti merken das. *(Vorschlag: Mad Dog hält ausnahmsweise den Mund und lenkt anschließend mit einem Witz ab, Rasti stellt keine Frage und wechselt das Thema. Beide wissen nicht, woher es kommt.)*
+Mad Dog und Rasti merken das. Mad Dog hält ausnahmsweise den Mund und lenkt anschließend mit einem Witz ab, Rasti stellt keine Frage und wechselt das Thema. Beide wissen nicht, woher es kommt.
 
 ### Das Darunter
 
 Ihre Ruhe stammt aus dem Handwerk. Wer auf ein Ziel wartet, lernt Geduld, Genauigkeit und das Schweigen, bis es soweit ist. Das hat sie nie abgelegt. Sie weiß, wie ein Mensch aussieht, bevor er markiert wird, und sie hört sofort, wenn im Sender jemand klingt, als würde er gesucht. Dann wird sie genauer, nicht lauter.
 
-Was sie dazu gebracht hat aufzuhören, erzählt sie nicht. *(Vorschlag: Sie wollte etwas tun, das der Menschheit beim Gewinnen hilft.)*
+Sie wollte etwas tun, das der Menschheit beim Gewinnen hilft, und Töten im Auftrag gehört idealistisch nicht dazu. Erzählt hat sie das nie.
 
-Der Kanister ist leer, weil jemand ihn vor langer Zeit mit der Zusage mitgenommen hat, ihn gefüllt zurückzubringen. Käthe füllt ihn seither nicht neu. Solange er leer ist, läuft die Schuld noch. *(Vorschlag, Zusammenhang mit dem Ausstieg offen.)*
+Der Kanister ist leer, weil jemand ihn vor langer Zeit mit der Zusage mitgenommen hat, ihn gefüllt zurückzubringen. Käthe füllt ihn seither nicht neu. Solange er leer ist, läuft die Schuld noch.
 
 Wenn ihr etwas Ehrliches herausrutscht, dann knapp:
 
@@ -76,9 +69,9 @@ Wenn ihr etwas Ehrliches herausrutscht, dann knapp:
 
 Käthe kam als Geocacherin zu Karten, Routen und Funden und wurde dort zur Killerin. Die Geocacher töten für [Killcoins](../Kanon/glossar.md#killcoin), und sie hat das über Jahre getan. Dann hat sie aufgehört. Dass sie ausgestiegen ist, wissen im Sender nur wenige, und sie selbst sagt es nie.
 
-Von den Geocachern hat sie das Netz behalten: Leute, die Wege kennen, Preise kennen und Gerüchte weitergeben. Mit diesen Kontakten handelt sie und besorgt Informationen. Wie die Geocacher zu ihrem Ausstieg stehen, ist offen. *(Vorschlag: Sie lassen sie in Ruhe, solange sie nichts verrät.)*
+Von den Geocachern hat sie das Netz behalten: Leute, die Wege kennen, Preise kennen und Gerüchte weitergeben. Mit diesen Kontakten handelt sie und besorgt Informationen. Die Geocacher lassen sie in Ruhe, solange sie nichts verrät.
 
-Killcoins sind ihr wunder Punkt, siehe oben. Sie nimmt keine an und nennt keinen Kurs für sie. *(Vorschlag, als Detail für Handelsszenen.)*
+Killcoins sind ihr wunder Punkt, siehe oben. Sie nimmt keine an und nennt keinen Kurs für sie.
 
 ## Senderfunktion
 
@@ -86,10 +79,10 @@ Käthe hält die Morning Show zusammen. Sie führt das Schwarze Brett, die Route
 
 ## Beziehungen
 
-- **[Mad Dog](Mad-Dog.md):** Sie ist die Einzige, die seine Fürsorge durchschaut, und die Einzige, die ihn dafür aufzieht, ohne dass er sich wehren kann. Seine Wärme prallt nicht an ihr ab. Bei Killcoins reagiert er auf ihre Wut, siehe oben. *(Vorschlag; er weiß möglicherweise nichts von ihrer Vergangenheit.)*
+- **[Mad Dog](Mad-Dog.md):** Sie ist die Einzige, die seine Fürsorge durchschaut, und die Einzige, die ihn dafür aufzieht, ohne dass er sich wehren kann. Seine Wärme prallt nicht an ihr ab. Bei Killcoins reagiert er auf ihre Wut, siehe oben.
 - **[Rasti](Rasti.md):** Sie ist hellwach, wenn er halb im Koma ist. Sie führt Buch über seine Tangenten. Sie hält ihn für den klügsten Menschen im Sender und würde das nie laut sagen. Bei Killcoins reagiert auch er auf ihre Wut, siehe oben.
 - **[Geocacher](../Gruppen/Roamer/geocacher.md):** ihre alte Fraktion, ihr Netz und ihr Grund, vorsichtig zu sein.
-- **Handelsposten:** Sie handelt über ihre Kontakte. Ein Heimatposten ist nicht festgelegt, das [Koordinaten-Kreuz](../Orte/Handelsposten/Koordinaten-Kreuz.md) der Geocacher läge nahe.
+- **Handelsposten:** Sie handelt über ihre Kontakte und ist keinem Posten fest zugeordnet.
 
 ## Storyfunktion
 
@@ -103,17 +96,3 @@ Käthe hält die Morning Show zusammen. Sie führt das Schwarze Brett, die Route
 - [Geocacher](../Gruppen/Roamer/geocacher.md) und [Roamer](../Gruppen/Roamer/index.md)
 - [Koordinaten-Kreuz](../Orte/Handelsposten/Koordinaten-Kreuz.md), Handelsposten der Geocacher
 - [Killcoin](../Kanon/glossar.md#killcoin)
-- Vorlage: [Standardprofil](../vorlagen/charaktere/Standardprofil.md)
-
-## Offene Punkte
-
-- **Alter:** Es gibt dafür bisher kein Feld in der Vorlage. Soll es ins Kurzprofil?
-- **Grund des Ausstiegs:** Als Arbeitsannahme steht „etwas tun, das der Menschheit beim Gewinnen hilft“. Gab es einen Auslöser, eine Person, ein Ereignis?
-- **Der Kanister:** Wer hat ihn mitgenommen? Hängt das mit dem Ausstieg zusammen? Die Geocacher leben laut Lore in Familienverbänden.
-- **Die Geocacher und der Ausstieg:** Wissen sie davon, und wie reagieren sie? Aussteiger kommen in der bisherigen Lore nicht vor, das wäre neuer Kanon.
-- **Wissen im Sender:** Wer von Mad Dog und Rasti kennt ihre Vergangenheit?
-- **Reaktionen von Mad Dog und Rasti:** Die beschriebenen Reaktionen sind ein Vorschlag. Sprechen die beiden sie je darauf an?
-- **Killcoins in der Sendung:** Wie oft kommt das Thema vor? Eine eigene Rubrik oder nur, wenn jemand es anspricht?
-- **Wetten auf Rasti** als wiederkehrende Rubrik: ja oder nein?
-- **Name und Rufname** bestätigen. „Die Frühschicht“ als Zweitname ist neu.
-- **Voice-ID** im Vertonungs-Agent eintragen, sobald vertont werden soll (nicht in diesem Profil).
