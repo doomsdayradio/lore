@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-04-16T20:46:14.041763Z",
+  "generated_at": "2026-12-12T19:37:21.830289Z",
   "source_story_root": "content/story/Kanon",
   "kanon": [
     {
@@ -60,6 +60,14 @@
       "kind": "entry"
     },
     {
+      "id": "wir-berichten-selbst-wenn-keiner-mehr-zuhoert",
+      "name": "Wir berichten, selbst wenn keiner mehr zuhört",
+      "story_file": "Kanon/Geschichten/Wir-berichten-selbst-wenn-keiner-mehr-zuhoert.md",
+      "category": "geschichten",
+      "section": "Geschichten",
+      "kind": "entry"
+    },
+    {
       "id": "geschichten",
       "name": "Geschichten",
       "story_file": "Kanon/Geschichten/index.md",
@@ -100,14 +108,6 @@
       "kind": "index"
     },
     {
-      "id": "standardprofil",
-      "name": "Standardprofil für Konflikte",
-      "story_file": "Kanon/Konflikte/Standardprofil.md",
-      "category": "konflikte",
-      "section": "Konflikte",
-      "kind": "entry"
-    },
-    {
       "id": "wenn-ein-echtes-tier-auftaucht",
       "name": "Wenn ein echtes Tier auftaucht",
       "story_file": "Kanon/Konflikte/Wenn-ein-echtes-Tier-auftaucht.md",
@@ -124,9 +124,81 @@
       "kind": "index"
     },
     {
+      "id": "2026-09-krisenherde-und-ki-wettlauf",
+      "name": "September 2026: Krisenherde und KI-Wettlauf",
+      "story_file": "Kanon/Timeline/2026-09-Krisenherde-und-KI-Wettlauf.md",
+      "category": "timeline",
+      "section": "Timeline",
+      "kind": "entry"
+    },
+    {
       "id": "2066-6-als-die-hillbillys-zu-faulen-begannen",
       "name": "2066.6: Als die Hillbillys zu faulen begannen",
       "story_file": "Kanon/Timeline/2066.6-Als-die-Hillbillys-zu-faulen-begannen.md",
+      "category": "timeline",
+      "section": "Timeline",
+      "kind": "entry"
+    },
+    {
+      "id": "das-ende",
+      "name": "Das Ende",
+      "story_file": "Kanon/Timeline/Das-Ende.md",
+      "category": "timeline",
+      "section": "Timeline",
+      "kind": "entry"
+    },
+    {
+      "id": "kanon-timeline-der-fast-schlag-auf-messingmarkt-9",
+      "name": "Der Fast-Schlag auf Messingmarkt 9 (Timeline)",
+      "story_file": "Kanon/Timeline/Der-Fast-Schlag-auf-Messingmarkt-9.md",
+      "category": "timeline",
+      "section": "Timeline",
+      "kind": "entry"
+    },
+    {
+      "id": "kanon-timeline-der-zero-leak",
+      "name": "Der Zero-Leak (Timeline)",
+      "story_file": "Kanon/Timeline/Der-Zero-Leak.md",
+      "category": "timeline",
+      "section": "Timeline",
+      "kind": "entry"
+    },
+    {
+      "id": "kanon-timeline-der-verlorene-pilger-killcoin",
+      "name": "Der verlorene Pilger-Killcoin (Timeline)",
+      "story_file": "Kanon/Timeline/Der-verlorene-Pilger-Killcoin.md",
+      "category": "timeline",
+      "section": "Timeline",
+      "kind": "entry"
+    },
+    {
+      "id": "kanon-timeline-die-jagd-um-laura",
+      "name": "Die Jagd um Laura (Timeline)",
+      "story_file": "Kanon/Timeline/Die-Jagd-um-Laura.md",
+      "category": "timeline",
+      "section": "Timeline",
+      "kind": "entry"
+    },
+    {
+      "id": "kanon-timeline-die-nacht-der-drei-stimmen",
+      "name": "Die Nacht der drei Stimmen (Timeline)",
+      "story_file": "Kanon/Timeline/Die-Nacht-der-drei-Stimmen.md",
+      "category": "timeline",
+      "section": "Timeline",
+      "kind": "entry"
+    },
+    {
+      "id": "staffel-1-signale-am-abgrund",
+      "name": "Staffel 1: Signale am Abgrund",
+      "story_file": "Kanon/Timeline/Staffel-1-Signale-am-Abgrund.md",
+      "category": "timeline",
+      "section": "Timeline",
+      "kind": "entry"
+    },
+    {
+      "id": "kanon-timeline-the-shop-fluestert",
+      "name": "The Shop flüstert (Timeline)",
+      "story_file": "Kanon/Timeline/The-Shop-fluestert.md",
       "category": "timeline",
       "section": "Timeline",
       "kind": "entry"
@@ -194,14 +266,6 @@
       "category": "ziele",
       "section": "Ziele",
       "kind": "index"
-    },
-    {
-      "id": "glossar",
-      "name": "Glossar",
-      "story_file": "Kanon/glossar.md",
-      "category": "glossar",
-      "section": null,
-      "kind": "glossary"
     },
     {
       "id": "kanon",
