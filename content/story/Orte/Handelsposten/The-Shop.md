@@ -1,6 +1,6 @@
 # The Shop
 
-Ein Ort, der Legende und Warnung zugleich ist. "[The Shop](../../Kanon/glossar.md#the-shop)" ist kein Laden, sondern eine Schnittstelle. Hier kauft man nicht mit Geld, sondern mit Daten – und manchmal mit dem Leben.
+Ein Ort, der Legende und Warnung zugleich ist. [The Shop](../../Kanon/glossar.md#the-shop) ist der Versandhandel des [Stack](../../Kanon/glossar.md#der-stack): ein Terminal in der toten Ebene, an dem man bestellt. Bezahlt wird mit Daten, Proben und Chips, Geld nimmt er nicht. Manchmal verlangt er dafür das Leben.
 
 ![alt text](The-Shop.jpg)
 
