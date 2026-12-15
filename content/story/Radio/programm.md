@@ -22,17 +22,30 @@ Das laufende Programm besteht nicht aus einem starren Sendeplan, sondern aus wie
 ### Nachrichten und menschliche Hauptstimmen
 
 - **[Welt am Abgrund](../Charaktere/Mad-Dog.md)** mit [Mad Dog](../Charaktere/Mad-Dog.md): mehrmals täglich, meist 3-5 Minuten pro Block. Fraktionskonflikte, Cache-Gerüchte, KI-Störungen, Warnungen und Fahndungen laufen hier durch den Filter aus Wut, Sarkasmus und erstaunlich oft korrekten Fakten.
-- **[Late Night Löter](../Charaktere/Rasti.md)** mit [Rasti](../Charaktere/Rasti.md): meist abends bis tief in die Nacht, oft 20-45 Minuten am Stück. Reparaturfunk, Nachtbeobachtungen, Werkstattwahn, Hörerchaos und Improvisation mit Kultstatus.
+- **[Late Night Löter](../Charaktere/Rasti.md)** mit [Rasti](../Charaktere/Rasti.md): meist abends bis tief in die Nacht, oft 20-45 Minuten am Stück. Reparaturfunk, Nachtbeobachtungen, Werkstattwahn, Hörerchaos und Improvisation mit Kultstatus. Rasti moderiert Late Night Löter weiter, auch wenn er morgens in der Morning Show sitzt.
 
 ### Sendungsprofile
 
 Die Sendungsprofile beschreiben Format, Ablauf und mögliche Stimmen getrennt voneinander. Eine Sendung kann deshalb je nach redaktioneller Entscheidung von unterschiedlichen Moderatorinnen und Moderatoren getragen werden.
 
 - **[Archiv-News](Shows/Archiv-News.md):** primär mit [Mad Dog](../Charaktere/Mad-Dog.md), vertretungsweise mit [Rasti](../Charaktere/Rasti.md).
+- **Guten Morgen, Doomsday** (Morning Show): täglich von 6 bis 10 Uhr, ersetzt in diesem Fenster die Zufallsrotation. Pro Sendung moderieren zwei der drei Hosts [Mad Dog](../Charaktere/Mad-Dog.md), [Rasti](../Charaktere/Rasti.md) und [Kanister-Käthe](../Charaktere/Kanister-Kaethe.md), zufällig gepaart. Jede Stunde folgt derselben Stundenuhr, dazu kommt ein eigenes Highlight. Vor jedem Song meldet sich das Duo kurz. Das Formatprofil steht noch aus.
+
+```text
+:00  Jingle, Nachrichten mit Wasteland-Schlagzeilen (Duo)
+:03  Wetter- und Gefahrenlage (ThermoBot-9)
+:04  Stunden-Highlight
+:20  Werbeblock 1 (Spotnik, 2-3 Spots)
+:30  Routenlage (Duo)
+:40  Wuttelefon (einer der beiden Hosts)
+:50  Werbeblock 2 (Spotnik, 2-3 Spots)
+```
+
+Die Highlights: 6:04 Uno Future, 7:04 Archiv-News, 8:04 Morsecode des Tages, 9:04 Band-Showcase. Das Geräusche-Raten zieht sich als Klammer durch die Sendung und wird gegen 9:45 aufgelöst.
 
 ### Feste Nachrichtenstrecke: Doomsday, Archiv, Wetter
 
-Die zentrale Nachrichtenstrecke von [Doomsday Radio](../Kanon/glossar.md#doomsday-radio) folgt in dieser Reihenfolge:
+In der Morning Show lesen beide Hosts die Nachrichten zur vollen Stunde, Archiv-News gibt es dort nur um 7 Uhr. Außerhalb der Morning Show folgt die zentrale Nachrichtenstrecke von [Doomsday Radio](../Kanon/glossar.md#doomsday-radio) mit Mad Dog in dieser Reihenfolge:
 
 1. **Doomsday-News:** [Mad Dog](../Charaktere/Mad-Dog.md) berichtet über aktuelle Nachrichten aus der [Wasteland](../Kanon/glossar.md#wasteland): Fraktionen, Konflikte, Funde, Stack-Signale und andere Ereignisse der Radiogegenwart.
 2. **Archiv-News:** Direkt danach wechselt Mad Dog hörbar das Blatt einer seltenen alten Zeitung und liest Nachrichten aus dem echten Jetzt, dem Jahr `2026`.
@@ -79,8 +92,10 @@ MUSIK
 - **[ThermoBot-9](Bots/ThermoBot-9.md)**: 2-3-mal täglich etwa eine Minute Wetter- und Gefahrenlage.
 - **[UNO-Orakel](Bots/uno-orakel.md)**: als `Uno Future` einmal täglich nach den Morgennachrichten, ungefähr eine Minute lang.
 - **[Piep Matze](Bots/piep-matze.md)**: der `Morsecode des Tages`, meist einmal täglich als 20-45-Sekunden-Einschub zwischen größeren Blöcken.
-- **[Echo-1](Bots/Echo-1.md)**: Musikfenster zwischen nahezu allen Segmenten; Songs laufen variabel, Übergänge und Einordnungen hängen an der Tageslage.
-- **[Spotnik](Bots/spotnik.md)**: Sponsorfenster, Ticket-Spots, Grüße und bezahlte Durchsagen zwischen den Hauptsegmenten, oft 30-60 Sekunden lang.
+- **[Echo-1](Bots/Echo-1.md)**: redaktioneller Bot für die Musikfenster zwischen nahezu allen Segmenten. Echo-1 steht nicht selbst am Mikro: Er liefert die Songauswahl und die Texte für Übergänge und Anmoderationen, die Moderatoren sprechen sie. Songs laufen variabel, Einordnungen hängen an der Tageslage.
+- **[Spotnik](Bots/spotnik.md)**: redaktioneller Bot für Sponsorfenster, Ticket-Spots, Grüße und bezahlte Durchsagen zwischen den Hauptsegmenten, oft 30-60 Sekunden lang. Auch Spotnik steht nicht selbst am Mikro. Seine Spots für fiktive Produkte liegen als fertige Audiodateien vor und laufen in den Werbeblöcken ganz normal. Die Hörergrüße schreibt Spotnik, das Duo liest sie vor.
+
+  Zusätzlich können bezahlte Spots im Auftrag entstehen. Echte Hörer kaufen sich mit Geld Vorteile, und jeder echte Hörer hat in der Doomsday-Welt einen Avatar mit Scrip. Ein Spot kann also von außen bezahlt sein und in der Welt als Auftrag dieses Avatars erscheinen. Echte Produktwerbung für Produkte von heute wird nicht eins zu eins gebaut: Der Redaktionsflow prüft sie gegen die Lore und baut eine Fassung, die in die Welt passt. Produktname und Firma bleiben erhalten, drumherum entsteht viel Doomsday-Survival.
 - **[D3PO](Bots/D3PO.md)**: feste abendliche `D3PO Sprechstunde` mit Hörerfällen, meist 19:30-20:00 Uhr.
 
 ### Musik, IDs und Zwischenschichten
@@ -136,20 +151,20 @@ Pro Sendung sollten nur wenige dieser Zeilen laufen, damit Wiedererkennung entst
 
 ## Beispiel-Sendetag
 
-So könnte ein typischer Tag bei [Doomsday Radio](../Kanon/glossar.md#doomsday-radio) aussehen:
+So könnte ein typischer Tag bei [Doomsday Radio](../Kanon/glossar.md#doomsday-radio) aussehen. Von 6 bis 10 Uhr läuft inzwischen die Morning Show „Guten Morgen, Doomsday“ mit ihrer Stundenuhr (siehe Sendungsprofile). Der Vormittag unten ist deshalb nur noch ein Beispiel für die übrigen Tageszeiten:
 
 ```text
 06:00  ♪ Jingle – „Doomsday Radio – aus der Asche der alten Welt..."
 06:01  🌡️ ThermoBot-9 – Morgenwetterbericht
        „UV-Index 14,3 – die Sonne hasst euch heute besonders."
-06:03  🎙️ Echo-1 – kurzes Wetter-Intro, dann Stranded-Stranglers-Rotation
+06:03  🎙️ Übergang (Text von Echo-1, gesprochen von den Moderatoren) – kurzes Wetter-Intro, dann Stranded-Stranglers-Rotation
        „Wenn ihr heute draußen verbrennt, dann bitte im Takt."
 06:06  🔮 Uno Future – Tägliche Lesung
        Vergangenheit: Blau 7 / Gegenwart: Rot Aussetzen / Zukunft: Gelb 2
 06:08  ♪ Jingle
 06:09  🔴 Welt am Abgrund – Morgennachrichten mit Mad Dog
 06:15  📢 Werbung – Steampunk Trader Handelsposten 7
-06:16  🎙️ Echo-1 – Übergang in einen harten Musikblock
+06:16  🎙️ Übergang (Text von Echo-1, gesprochen von den Moderatoren) – harter Musikblock
 06:17  ♪ Stranded Stranglers – Rostköter / Katalogtitel
 06:20  📢 Werbung – Hillbilly Joe's Moonshine
 
@@ -175,7 +190,7 @@ So könnte ein typischer Tag bei [Doomsday Radio](../Kanon/glossar.md#doomsday-r
 18:30  📢 Konzertticket-Spot – Ödlandarena, Magier-Pyro inklusive
 18:31  ♪ Abend-Musikstrecke aus dem Stranded-Stranglers-Katalog
 19:30  ☎️ D3PO Sprechstunde – Call-in-Fälle, Beichten und unbequeme Rückfragen
-19:58  🎙️ Echo-1 – harter Übergang in die Nachtrotation
+19:58  🎙️ Übergang (Text von Echo-1, gesprochen von den Moderatoren) – harter Übergang in die Nachtrotation
 21:30  Late Night Löter mit Rasti
        Reparaturfunk, Nachtmeldungen und Musik für die letzte Schicht
 
