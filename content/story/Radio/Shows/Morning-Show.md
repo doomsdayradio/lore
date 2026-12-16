@@ -33,7 +33,7 @@ Jeder Break schreibt die Rollen nach den Charakterprofilen der beiden Hosts des 
 | :04 | Stunden-Highlight | siehe unten | ein bis fünf Minuten |
 | :20 | Werbeblock 1 | [Spotnik](../Bots/spotnik.md) | zwei bis drei Spots am Stück |
 | :30 | Routenlage | Duo | freie Strecken und Gefahren, etwa eine Minute |
-| :40 | Wuttelefon | ein Host des Tages | ein Anrufer lässt Dampf ab, etwa drei Minuten |
+| :40 | Aggro-Line | ein Host des Tages | ein Anrufer lässt Dampf ab, etwa drei Minuten |
 | :50 | Werbeblock 2 | [Spotnik](../Bots/spotnik.md) | zwei bis drei Spots am Stück |
 
 Zwischen den festen Punkten läuft Musik. Der letzte Break vor der vollen Stunde teasert das nächste Highlight.

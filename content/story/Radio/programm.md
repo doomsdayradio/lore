@@ -37,7 +37,7 @@ Die Sendungsprofile beschreiben Format, Ablauf und mögliche Stimmen getrennt vo
 :04  Stunden-Highlight
 :20  Werbeblock 1 (Spotnik, 2-3 Spots)
 :30  Routenlage (Duo)
-:40  Wuttelefon (einer der beiden Hosts)
+:40  Aggro-Line (einer der beiden Hosts)
 :50  Werbeblock 2 (Spotnik, 2-3 Spots)
 ```
 
