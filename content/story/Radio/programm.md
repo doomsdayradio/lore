@@ -29,7 +29,7 @@ Das laufende Programm besteht nicht aus einem starren Sendeplan, sondern aus wie
 Die Sendungsprofile beschreiben Format, Ablauf und mögliche Stimmen getrennt voneinander. Eine Sendung kann deshalb je nach redaktioneller Entscheidung von unterschiedlichen Moderatorinnen und Moderatoren getragen werden.
 
 - **[Archiv-News](Shows/Archiv-News.md):** primär mit [Mad Dog](../Charaktere/Mad-Dog.md), vertretungsweise mit [Rasti](../Charaktere/Rasti.md).
-- **Guten Morgen, Doomsday** (Morning Show): täglich von 6 bis 10 Uhr, ersetzt in diesem Fenster die Zufallsrotation. Pro Sendung moderieren zwei der drei Hosts [Mad Dog](../Charaktere/Mad-Dog.md), [Rasti](../Charaktere/Rasti.md) und [Kanister-Käthe](../Charaktere/Kanister-Kaethe.md), zufällig gepaart. Jede Stunde folgt derselben Stundenuhr, dazu kommt ein eigenes Highlight. Vor jedem Song meldet sich das Duo kurz. Das Formatprofil steht noch aus.
+- **Guten Morgen, Doomsday** (Morning Show): täglich von 6 bis 10 Uhr, ersetzt in diesem Fenster die Zufallsrotation. Pro Sendung moderieren zwei der drei Hosts [Mad Dog](../Charaktere/Mad-Dog.md), [Rasti](../Charaktere/Rasti.md) und [Kanister-Käthe](../Charaktere/Kanister-Kaethe.md), zufällig gepaart. Jede Stunde folgt derselben Stundenuhr, dazu kommt ein eigenes Highlight. Vor jedem Song meldet sich das Duo kurz. Das [Formatprofil](Shows/Morning-Show.md) beschreibt Paarungen, Stundenuhr und Break-Regeln.
 
 ```text
 :00  Jingle, Nachrichten mit Wasteland-Schlagzeilen (Duo)
