@@ -24,4 +24,8 @@ Verätzte Agrarflächen, in denen widerstandsfähige Kräuter und Fleischpflanze
 - dichte [Wildhopfen](../../Assets/Pflanzen/Wilder-Hopfen.md)-Netze für Lagergrenzen und Notseile
 - [Rohrkolben](../../Assets/Pflanzen/Rohrkolben.md) als knappe, aber verlässliche Kochknolle
 
+## Der Stumpf
+
+Hier stand 2222 der [Apfelbaum](../../Kanon/Geschichten/Der-Baum-auf-dem-Dornacker.md). Auf dem Stumpf liegen Apfelscheine, die nie eingelöst wurden.
+
 → Zurück: [Zonen](index.md)

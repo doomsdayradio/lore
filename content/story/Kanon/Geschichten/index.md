@@ -14,6 +14,7 @@ Hier liegen die konkreten Fälle des Kanons: Ereignisse, Gerüchte mit belastbar
 - [Der Zero-Leak](Der-Zero-Leak.md) - Veröffentlichung echter Zero-Namen mit Folgen für Unterwelt, [Hardliner](../glossar.md#hardliner) und Zero-Politik.
 - [Die Leerrückkehrerin](Die-Leerrueckkehrerin.md) - einmalige Rückkehrfigur aus der [Mahlwüste](../index.md) mit entpersonalisierter Sprache und Funkstörungen in ihrer Nähe.
 - [Die Jagd um Laura](Die-Jagd-um-Laura.md) - konkrete Eskalation um Laura, Branko, Krellsturm und einen Schlag gegen die Zeros, der später politischen Nachhall bekommt.
+- [Der Baum auf dem Dornacker](Der-Baum-auf-dem-Dornacker.md) - Apfelscheine, Erntenacht und Kerne, die so viel wert sind wie ein Menschenleben.
 
 ## Alte Konfliktideen (Archiv)
 
