@@ -89,6 +89,7 @@ Machtbildung         Systemkaskaden           Geschichten und Meilensteine final
 | [Wenn Kontakt aus der Wüste kommt](Wenn-Kontakt-aus-der-Wueste-kommt.md) | Außenräume sind noch normale Randlandschaften | Fernräume verschwinden aus Sicht und Kontrolle | Signale, Rückkehrer und Kontaktfäden verdichten sich über mehrere Jahre | erster asymmetrischer Kontakt oder neue Fraktion aus dem Außenraum |
 | [Wenn die Zeros verschwinden](Wenn-die-Zeros-verschwinden.md) | Eigentums- und Plattformlogik der Vorwelt bildet ihre Wurzel | Zeros retten sich über einen harten Deal mit dem Stack | ihr Sonderstatus wird früh politisch, juristisch und operativ angegriffen | möglicher Endgame-Zerfall bis hin zum späteren Verschwinden |
 | [Die Jagd um Laura](Die-Jagd-um-Laura.md) | Vorweltliche Besitz- und Markierungslogik bildet den späteren Sprengstoff | gewöhnliches Tierleben wird nach dem Doomsday fast unvorstellbar | aus dem Huhn Laura wird ein mobiler Jagd-, Mythos-, Rechts- und Märtyrerfall um Branko und die Zeros | bleibt Referenzfall für Eigentum, lebendiges Leben und Anti-Zero-Recht |
+| [Der Baum auf dem Dornacker](Der-Baum-auf-dem-Dornacker.md) | Obst ist Lizenzware | Obstbäume verschwinden aus der Alltagserfahrung | ein einzelner Apfelbaum wird zum Spekulations-, Jagd- und Saatgutfall | die Bäume werden zum vererbbaren Besitz, den keine Zero gezählt hat |
 | [Das Ende](Das-Ende.md) | finale Kontrollfantasien liegen schon in der Vorwelt | der Doomsday setzt den Prozess des Stack-Endzustands überhaupt erst in Gang | in der Radiogegenwart nur als schwarzer Horizont und ferne Prognose lesbar | möglicher finaler Zustand des Stack im Jahr 2326 |
 
 ### Staffel-Zuordnung der zentralen Achsen
@@ -107,6 +108,7 @@ Machtbildung         Systemkaskaden           Geschichten und Meilensteine final
 | [Wenn Kontakt aus der Wüste kommt](Wenn-Kontakt-aus-der-Wueste-kommt.md) | fernes Signalrauschen | Rückkehrer und Spurenketten häufen sich | Kontakt wird plausibel | Fremdraum wird politische Realität | neue Außenordnung oder neue Fraktion |
 | [Wenn die Zeros verschwinden](Wenn-die-Zeros-verschwinden.md) | Sonderstatus steht noch, bekommt aber erste politische und materielle Risse | Verdichtung der Schwächezeichen und juristische Delegitimierung | Sonderstatus wird operativ angreifbar und bündnisfähig bekämpft | Zero-Häuser fallen als offener Machtblock; nur Reste, Fluchten und Beute bleiben | Nachverwertung, Restjagd und Neuordnung nach dem Fall |
 | [Die Jagd um Laura](Die-Jagd-um-Laura.md) | Ausnahmefund, Jagd, Krell, Zero-Schlag und frühe politische Sprengkraft laufen als erster Großfall zusammen | Mythos, Gerichtskirche und Laura-Gesetz kippen den Fall in Recht und Anti-Zero-Politik | Referenzstoff gegen Besitz- und Zero-Logik wird operativ verwendet | harter Märtyrer- und Deutungsfall | dauerhafter Rechts- und Mythoshebel gegen die Zero-Ordnung |
+| [Der Baum auf dem Dornacker](Der-Baum-auf-dem-Dornacker.md) | Blüte, Apfelscheine, Erntenacht und Jagd auf die Kerne | erste Keimlinge stehen unter Kopfgeld | ein junger Baum wird zum Fall unter dem Laura-Gesetz | wer einen Baum hat, muss weniger leihen | die Jagd gilt guten Standorten |
 | [Das Ende](Das-Ende.md) | nur als schwarzer Horizont denkbar | Prognose- und Predigtstoff | technische Endzustandsidee wird plausibler | Endgame-Sprache greift auf die Gegenwart über | möglicher finaler Stack-Zustand im Jahr 2326 |
 
 ### Leseregel
@@ -125,6 +127,7 @@ Machtbildung         Systemkaskaden           Geschichten und Meilensteine final
 - [Staffel 1: Signale am Abgrund](Staffel-1-Signale-am-Abgrund.md) - WIP-Entwurf für fünf gleichwertige Geschichten im Jahr 2222, ohne Festlegung auf Radioformate.
 - [September 2026: Krisenherde und KI-Wettlauf](2026-09-Krisenherde-und-KI-Wettlauf.md) - Nachrichtenlauf aus 2026 IRL, im Doomsday-Kalender als Vorabendjahr 2221 geführt.
 - [2066.6: Als die Hillbillys zu faulen begannen](2066.6-Als-die-Hillbillys-zu-faulen-begannen.md) - langsamer Verfall aus Giften, Ritualen, Inzucht und Schimmelrattenbefall, der später zur echten Zukunftsgefahr für Überlebende werden kann.
+- [Der Baum auf dem Dornacker](Der-Baum-auf-dem-Dornacker.md) - datierter Story-Strang um einen Apfelbaum, Apfeltrude und die Jagd auf seine Kerne.
 - [Das Ende](Das-Ende.md) - ferner Endpunkt der Timeline, in dem der Stack den finalen Zustand erreicht hat.
 - [Der Fast-Schlag auf Messingmarkt 9](Der-Fast-Schlag-auf-Messingmarkt-9.md) - Staffel-1-Warnfall über Generatorhybris, Zielstrahl und die technische Reaktionsschwelle des Himmels.
 - [Der verlorene Pilger-Killcoin](Der-verlorene-Pilger-Killcoin.md) - Staffel-1-Gerücht um einen Genesis-Coin, dessen Suchbewegung weit über den eigentlichen Fund hinauswirkt.
