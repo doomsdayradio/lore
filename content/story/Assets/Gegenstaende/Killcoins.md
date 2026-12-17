@@ -106,6 +106,10 @@ Die [Zeros](../../Kanon/glossar.md#zeros) vergeben keine Geschenke. Wer Ressourc
 
 Zwischen Schutz und Jagd liegt dabei ein dritter Zustand: **Zero-Obhut**. Wer nicht sofort dem Markt übergeben wird, kann als gebundener Mensch in Hausdienste, Pflege, Aufzucht, Verwaltung oder andere kontrollierte Verwendungen überführt werden. Solche Menschen gelten als **Hausbestand**: nicht frei, aber auch noch nicht als verlorene Ziele. Erst wenn ihre Hülle in den offenen Umlauf kippt, wird aus Gebundenheit ein öffentlicher Todesvertrag.
 
+### Die Coinliste
+
+Am [Koordinaten-Kreuz](../../Orte/Handelsposten/Koordinaten-Kreuz.md#die-coinliste) zeigt ein großes Display die Liste bekannter Coinbesitzer. Wer dort mit Rufnamen steht, ist gefährdet: Jäger wissen dann, dass bei dieser Person ein Coin oder eine Hülle zu holen ist.
+
 ### Objekt-Bounties
 
 Nicht jeder [Killcoin](../../Kanon/glossar.md#killcoin) zielt auf einen Menschen. Manchmal setzen die [Zeros](../../Kanon/glossar.md#zeros) Coins auf **Objekte**: Loot, Tech, Relikte der alten Welt.

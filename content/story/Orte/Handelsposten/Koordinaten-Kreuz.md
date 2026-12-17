@@ -82,6 +82,12 @@ Darauf basierend vergeben Logbuch-Führer Tierzeichen-Aufträge:
 
 Zeit und Ort sind die einzigen Konstanten.
 
+### Die Coinliste
+
+Im Koordinaten-Kreuz hängt ein großes Display, das niemand übersehen kann. Darauf steht die Liste bekannter [Coinbesitzer](../../Assets/Gegenstaende/Killcoins.md#die-coinliste): Wer eine Hülle oder einen vollen Coin hat und wessen Besitz sich herumgesprochen hat, erscheint dort mit Rufnamen. Echte Identitäten stehen auch hier nicht.
+
+Wer die Dose betritt, liest die Liste zuerst. Ein neuer Rufname darauf bedeutet, dass Jäger wissen, bei wem sich die Suche lohnt.
+
 ### Ungeschriebene Regeln
 
 - Keine echten Identitäten
