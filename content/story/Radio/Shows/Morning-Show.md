@@ -33,7 +33,7 @@ Jeder Break schreibt die Rollen nach den Charakterprofilen der beiden Hosts des 
 | :04 | Stunden-Highlight | siehe unten | ein bis fünf Minuten |
 | :20 | Werbeblock 1 | [Spotnik](../Bots/spotnik.md) | zwei bis drei Spots am Stück |
 | :30 | Routenlage | Duo | freie Strecken und Gefahren, etwa eine Minute |
-| :40 | Wuttelefon | ein Host des Tages | ein Anrufer lässt Dampf ab, etwa drei Minuten |
+| :40 | [Aggro-Line](#aggro-line) | nur der Anrufer | ein Wutausbruch, etwa eine Minute |
 | :50 | Werbeblock 2 | [Spotnik](../Bots/spotnik.md) | zwei bis drei Spots am Stück |
 
 Zwischen den festen Punkten läuft Musik. Der letzte Break vor der vollen Stunde teasert das nächste Highlight.
@@ -50,6 +50,12 @@ Zwischen den festen Punkten läuft Musik. Der letzte Break vor der vollen Stunde
 ### Geräusche-Raten
 
 Jeden Tag gibt es ein längst vergessenes Geräusch aus unserer Zeit, etwa ein Modem oder ein Kühlschrankbrummen. Das Duo spielt es in jeder Stunde in ein bis zwei Breaks an und erinnert an das große Gewinnspiel. Gegen 9:45 kommen die Anrufer durch. Sie raten meist herrlich daneben, danach wird aufgelöst.
+
+## Aggro-Line
+
+Bei der Aggro-Line gibt es keinen Host. Man hört nur den Anrufer. Er dreht einmal komplett durch, flucht derb und knallt mitten in der Wut den Hörer auf. Danach ist das Format vorbei.
+
+Die Anrufer sind erfunden. Der Anlass ist ein kleiner Ärger aus dem Alltag in der [Wasteland](../../Kanon/glossar.md#wasteland). Die Stimme klingt nach schlechter Leitung und übersteuert beim Schreien. Reale Personen und Hetze gegen Menschengruppen kommen nicht vor.
 
 ## Moderationsbreaks
 
