@@ -6,28 +6,6 @@
   <title>Doomsday Radio – Timeline</title>
   <meta name="description" content="__DESCRIPTION__" />
   <link rel="canonical" href="__PAGE_URL__" />
-<script>
-// Zusatzregeln für die Netzplan-Ansicht. Als Laufzeit-Stylesheet, weil der Build alle <style>-Blöcke durch design-system.css ersetzt.
-(()=>{const st=document.createElement("style");st.textContent=`
-    @scope (.timeline-app) {
-      .proto-board { position: relative; margin: 0 0 14px; border: 2px solid var(--bezel-hi); border-radius: var(--panel-radius); background: rgba(10, 6, 4, .55); overflow: hidden; }
-      .proto-board svg { display: block; width: 100%; user-select: none; -webkit-user-select: none; }
-      #svg { touch-action: none; cursor: grab; } #svg.drag { cursor: grabbing; }
-      #mini { height: 54px; cursor: pointer; border-top: 1px solid var(--line); }
-      svg text { fill: var(--text); font: 12px var(--mono-font); }
-      .st { cursor: pointer; } .st:hover circle { filter: brightness(1.35); }
-      .proto-hint { color: var(--muted); font: 12px var(--mono-font); margin: 6px 2px 12px; }
-      .proto-cards { display: grid; gap: 14px; }
-      .proto-cards .module-card-body { display: block; padding: 18px 24px; }
-      .proto-cards h2 { margin: 0 0 8px; font: 400 1.4rem var(--title-font); letter-spacing: .04em; color: var(--ddd-color-heading-1); }
-      .proto-cards p { margin: 0; line-height: 1.55; color: var(--text); }
-      .proto-cards a { color: var(--ddd-color-signal); }
-      .proto-cards .module-card-footer em { color: var(--muted); font-style: normal; }
-      .toolbar.proto-tools { grid-template-columns: 1fr; }
-      .proto-tools .toolbar-group { flex-wrap: wrap; }
-    }
-`;document.head.appendChild(st)})();
-</script>
 </head>
 <body>
   <canvas id="dust"></canvas>
@@ -48,10 +26,10 @@
       </div>
       <div><a class="hero-link" href="../index.html">Zurück zum Kanon</a></div>
     </section>
-    <section class="toolbar proto-tools"><div class="toolbar-group action-group" id="nav"></div></section>
-    <div class="proto-board"><svg id="svg"></svg><svg id="mini"></svg></div>
-    <div class="proto-hint">Scrollen oder Zwei-Finger-Geste: zoomen. Ziehen: verschieben. Bündel anklicken: hineinzoomen. Nah genug dran: Tag anklicken.</div>
-    <div class="proto-cards" id="card"><p class="proto-hint">Klick eine Station, ein Bündel oder einen Tag an.</p></div>
+    <section class="toolbar netz-tools"><div class="toolbar-group action-group" id="nav"></div></section>
+    <div class="netz-board"><svg id="svg"></svg><svg id="mini"></svg></div>
+    <div class="netz-hint">Scrollen oder Zwei-Finger-Geste: zoomen. Ziehen: verschieben. Bündel anklicken: hineinzoomen. Nah genug dran: Tag anklicken.</div>
+    <div class="netz-cards" id="card"><p class="netz-hint">Klick eine Station, ein Bündel oder einen Tag an.</p></div>
   </div>
   </main>
 <script>
@@ -86,9 +64,9 @@ const now=new Date(),todayT=dayT(now.getFullYear()+195,now.getMonth(),now.getDat
 function axis(){let o="";const a=tOf(Math.max(u0,0)),b=tOf(Math.min(u1,UMAX));
  ERAS.forEach((e,i)=>{const x=X(e.u),w=X(e.u+e[2])-x;if(x>W||x+w<0)return;
   o+=`<rect x="${x}" y="0" width="${w}" height="${H}" fill="${e[4]}" fill-opacity=".16"/><rect x="${x}" y="0" width="${w}" height="26" fill="${e[4]}" fill-opacity=".30"/><line x1="${x}" x2="${x}" y1="0" y2="${H}" stroke="var(--ddd-color-line-subtle)"/>`;
-  const l=Math.max(x,0),r=Math.min(x+w,W);if(r-l>60)o+=`<text x="${(l+r)/2}" y="16" text-anchor="middle" style="fill:var(--ddd-paper-200);font-weight:700;letter-spacing:.14em">${esc(fit(e[3].toUpperCase(),r-l-30))}</text>`;
+  const l=Math.max(x,0),r=Math.min(x+w,W);if(r-l>60)o+=`<text x="${(l+r)/2}" y="16" text-anchor="middle" fill="var(--ddd-paper-200)" font-weight="700" letter-spacing="1.7">${esc(fit(e[3].toUpperCase(),r-l-30))}</text>`;
   const ppy=w/(e[1]-e[0]),from=Math.max(e[0],Math.floor(a)),to=Math.min(e[1],Math.ceil(b)+1);
-  const tick=(px,label,strong,y=34)=>{if(px<-60||px>W+60)return;o+=`<line x1="${px}" x2="${px}" y1="${y+5}" y2="${H}" stroke="${strong?"var(--ddd-color-line-subtle)":"rgba(240,186,146,0.08)"}"/>`;if(label)o+=`<text x="${px+4}" y="${y}" style="fill:${strong?"var(--ddd-color-text)":"var(--ddd-color-muted)"};font-size:11px">${label}</text>`};
+  const tick=(px,label,strong,y=34)=>{if(px<-60||px>W+60)return;o+=`<line x1="${px}" x2="${px}" y1="${y+5}" y2="${H}" stroke="${strong?"var(--ddd-color-line-subtle)":"rgba(240,186,146,0.08)"}"/>`;if(label)o+=`<text x="${px+4}" y="${y}" fill="${strong?"var(--ddd-color-text)":"var(--ddd-color-muted)"}" font-size="11">${label}</text>`};
   const step=ppy>44?1:ppy*5>44?5:ppy*10>44?10:ppy*25>44?25:50;
   for(let y=Math.ceil(from/step)*step;y<to;y+=step){tick(X(uOf(y)),ppy<420?y:"",true);
    if(ppy>=420)for(let m=0;m<12;m++){const mx=XT(dayT(y,m,1)),mw=ppy/12;if(mx>W+60||mx+mw<-60)continue;
@@ -96,7 +74,7 @@ function axis(){let o="";const a=tOf(Math.max(u0,0)),b=tOf(Math.min(u1,UMAX));
     const ppd=ppy/365;if(ppd>7)for(let d=1,n=new Date(Date.UTC(y,m+1,0)).getUTCDate();d<=n;d++){const t=dayT(y,m,d),dx=XT(t);
      if(selDay===t.toFixed(5))o+=`<rect x="${dx}" y="38" width="${ppd}" height="${H}" fill="var(--ddd-color-signal)" fill-opacity=".13"/>`;
      tick(dx,ppd>20||d%5==1&&d<30?d+".":"",false,50)}}}});
- const tx=XT(todayT);if(tx>-80&&tx<W+80)o+=`<line x1="${tx}" x2="${tx}" y1="38" y2="${H}" stroke="var(--ddd-color-danger)" stroke-width="2"/><text x="${tx+5}" y="${H-5}" style="fill:var(--ddd-color-danger);font-weight:800">HEUTE</text>`;
+ const tx=XT(todayT);if(tx>-80&&tx<W+80)o+=`<line x1="${tx}" x2="${tx}" y1="38" y2="${H}" stroke="var(--ddd-color-danger)" stroke-width="2"/><text x="${tx+5}" y="${H-5}" fill="var(--ddd-color-danger)" font-weight="800">HEUTE</text>`;
  return o}
 let groups=[];
 function render(){W=svg.clientWidth||1200;let o=axis();groups=[];const pxDay=XT(2222+1/365)-XT(2222);
@@ -105,27 +83,28 @@ function render(){W=svg.clientWidth||1200;let o=axis();groups=[];const pxDay=XT(
   const cl=[];list.forEach((e,i)=>{const x=xs[i],g=cl.at(-1);if(g&&x-g.last<24){g.ev.push(e);g.last=x;g.x=(g.first+x)/2}else cl.push({x,first:x,last:x,ev:[e]})});
   let busy=-1e9;cl.forEach((g,i)=>{if(g.x<-30||g.x>W+30)return;const n=g.ev.length,id=groups.push(g)-1,e=g.ev[0];
    o+=`<g class="st" data-g="${id}">`;
-   o+=n>1?`<circle cx="${g.x}" cy="${y}" r="${Math.min(10+n,16)}" fill="${c}"/><text x="${g.x}" y="${y+4}" text-anchor="middle" style="fill:var(--ddd-ink-900);font-weight:800">${n}</text>`
+   o+=n>1?`<circle cx="${g.x}" cy="${y}" r="${Math.min(10+n,16)}" fill="${c}"/><text x="${g.x}" y="${y+4}" text-anchor="middle" fill="var(--ddd-ink-900)" font-weight="800">${n}</text>`
     :`<circle cx="${g.x}" cy="${y}" r="7" fill="${e.prec==="day"?c:"var(--ddd-ink-900)"}" stroke="${c}" stroke-width="3" ${e.prec==="none"?'stroke-dasharray="3 3"':""}/>`;
    o+=`<title>${esc(n>1?n+" Ereignisse":e.display_label+": "+e.title)}</title></g>`;
    const room=(cl[i+1]?cl[i+1].first:W)-g.x-4,start=Math.max(g.x-6,busy+10);
-   const max=Math.min(room+(g.x-start),260);if(n===1&&max>50){const t=fit(e.title,max);o+=`<text x="${start}" y="${y+22}" style="font-size:11.5px">${esc(t)}</text>`;busy=start+meas.measureText(t).width}});
-  o+=`<rect x="6" y="${y-30}" width="${meas.measureText(s).width+22}" height="17" rx="8" fill="var(--ddd-ink-900)"/><text x="14" y="${y-18}" style="fill:${c};font-weight:700">${esc(s)}</text>`});
+   const max=Math.min(room+(g.x-start),260);if(n===1&&max>50){const t=fit(e.title,max);o+=`<text x="${start}" y="${y+22}" fill="var(--ddd-color-text)" font-size="11.5">${esc(t)}</text>`;busy=start+meas.measureText(t).width}});
+  o+=`<rect x="6" y="${y-30}" width="${meas.measureText(s).width+22}" height="17" rx="8" fill="var(--ddd-ink-900)"/><text x="14" y="${y-18}" fill="${c}" font-weight="700">${esc(s)}</text>`});
  svg.innerHTML=o;drawMini()}
 function drawMini(){const w=mini.clientWidth||1200,mx=u=>L+u/UMAX*(w-2*L);let o="";
- ERAS.forEach(e=>o+=`<rect x="${mx(e.u)}" y="0" width="${mx(e.u+e[2])-mx(e.u)}" height="54" fill="${e[4]}" fill-opacity=".22"/><line x1="${mx(e.u)}" x2="${mx(e.u)}" y1="0" y2="54" stroke="var(--ddd-color-line-subtle)"/><text x="${mx(e.u)+5}" y="50" style="fill:var(--ddd-color-muted);font-size:10px">${esc(fit(e[3],mx(e.u+e[2])-mx(e.u)-8))}</text>`);
+ ERAS.forEach(e=>o+=`<rect x="${mx(e.u)}" y="0" width="${mx(e.u+e[2])-mx(e.u)}" height="54" fill="${e[4]}" fill-opacity=".22"/><line x1="${mx(e.u)}" x2="${mx(e.u)}" y1="0" y2="54" stroke="var(--ddd-color-line-subtle)"/><text x="${mx(e.u)+5}" y="50" fill="var(--ddd-color-muted)" font-size="10">${esc(fit(e[3],mx(e.u+e[2])-mx(e.u)-8))}</text>`);
  ev.forEach(e=>o+=`<circle cx="${mx(uOf(e.t))}" cy="${6+strands.indexOf(e.strand)*2.4}" r="2" fill="${color(e.strand)}"/>`);
  const a=mx(Math.max(u0,0)),b=mx(Math.min(u1,UMAX));o+=`<rect x="${a}" y="1" width="${Math.max(b-a,4)}" height="52" rx="4" fill="var(--ddd-color-signal)" fill-opacity=".1" stroke="var(--ddd-color-signal)"/>`;mini.innerHTML=o}
 const link=e=>esc(e.href);
-const box=(kicker,id,body,foot)=>`<article class="module-card"><header class="module-card-header"><span class="header-left"><i class="status-indicator-dot"></i><span>${kicker}</span></span><span class="module-card-id"${id[1]?` style="color:${id[1]}"`:""}>${esc(id[0])}</span></header><div class="module-card-body">${body}</div>${foot?`<footer class="module-card-footer">${foot}</footer>`:""}</article>`;
+const box=(kicker,id,body,foot)=>`<article class="module-card"><header class="module-card-header"><span class="header-left"><i class="status-indicator-dot"></i><span>${kicker}</span></span><span class="module-card-id"${id[1]?` data-c="${id[1]}"`:""}>${esc(id[0])}</span></header><div class="module-card-body">${body}</div>${foot?`<footer class="module-card-footer">${foot}</footer>`:""}</article>`;
 const item=e=>box(esc(e.prec==="none"?"ohne Datum":e.display_label),[e.strand,color(e.strand)],`<h2>${esc(e.title)}</h2><p>${esc(e.summary||"")}</p>`,e.href?`<a href="${link(e)}">Detailseite öffnen →</a>`:"");
-function show(list){card.innerHTML=list.map(item).join("")}
+const put=h=>{card.innerHTML=h;card.querySelectorAll("[data-c]").forEach(n=>{n.style.color=n.dataset.c})};
+function show(list){put(list.map(item).join(""))}
 function click(x,y,target){const g=target.closest?.(".st");
  if(g){const c=groups[+g.dataset.g];if(c.ev.length>1){const a=uOf(c.ev[0].t),b=uOf(c.ev.at(-1).t);if(b-a>.004){const pad=Math.max((b-a)*.35,.02);fly(a-pad,b+pad)}}show(c.ev);return}
  if(XT(2222+1/365)-XT(2222)>7){const t=tOf(uAt(x)),yr=Math.floor(t),d=new Date(Date.UTC(yr,0,1)+(t-yr)*(Date.UTC(yr+1,0,1)-Date.UTC(yr,0,1))),dt=dayT(yr,d.getUTCMonth(),d.getUTCDate());
   selDay=dt.toFixed(5);render();const hits=ev.filter(e=>e.prec==="day"&&Math.abs(e.t-dt)<.001);
   const day=`${d.getUTCDate()}. ${MON[d.getUTCMonth()]} ${yr}`;
-  card.innerHTML=hits.length?hits.map(item).join(""):box(day,["Tag",""],"<p>Für diesen Tag ist nichts eingetragen.</p>")}}
+  put(hits.length?hits.map(item).join(""):box(day,["Tag",""],"<p>Für diesen Tag ist nichts eingetragen.</p>"))}}
 // Bedienung
 const zoomAt=(x,f)=>{cancelAnimationFrame(anim);const u=uAt(x);set(u-(u-u0)*f,u+(u1-u)*f)};
 const pan=dx=>{const d=dx/(W-2*L)*(u1-u0);set(u0+d,u1+d)};
