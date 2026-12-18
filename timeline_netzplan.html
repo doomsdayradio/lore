@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="de" data-mode="ddd">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Doomsday Radio – Timeline</title>
+  <meta name="description" content="__DESCRIPTION__" />
+  <link rel="canonical" href="__PAGE_URL__" />
+<script>
+// Zusatzregeln für die Netzplan-Ansicht. Als Laufzeit-Stylesheet, weil der Build alle <style>-Blöcke durch design-system.css ersetzt.
+(()=>{const st=document.createElement("style");st.textContent=`
+    @scope (.timeline-app) {
+      .proto-board { position: relative; margin: 0 0 14px; border: 2px solid var(--bezel-hi); border-radius: var(--panel-radius); background: rgba(10, 6, 4, .55); overflow: hidden; }
+      .proto-board svg { display: block; width: 100%; user-select: none; -webkit-user-select: none; }
+      #svg { touch-action: none; cursor: grab; } #svg.drag { cursor: grabbing; }
+      #mini { height: 54px; cursor: pointer; border-top: 1px solid var(--line); }
+      svg text { fill: var(--text); font: 12px var(--mono-font); }
+      .st { cursor: pointer; } .st:hover circle { filter: brightness(1.35); }
+      .proto-hint { color: var(--muted); font: 12px var(--mono-font); margin: 6px 2px 12px; }
+      .proto-cards { display: grid; gap: 14px; }
+      .proto-cards .module-card-body { display: block; padding: 18px 24px; }
+      .proto-cards h2 { margin: 0 0 8px; font: 400 1.4rem var(--title-font); letter-spacing: .04em; color: var(--ddd-color-heading-1); }
+      .proto-cards p { margin: 0; line-height: 1.55; color: var(--text); }
+      .proto-cards a { color: var(--ddd-color-signal); }
+      .proto-cards .module-card-footer em { color: var(--muted); font-style: normal; }
+      .toolbar.proto-tools { grid-template-columns: 1fr; }
+      .proto-tools .toolbar-group { flex-wrap: wrap; }
+    }
+`;document.head.appendChild(st)})();
+</script>
+</head>
+<body>
+  <canvas id="dust"></canvas>
+  <div class="scanlines"></div>
+  <div class="vignette"></div>
+  <div class="rust-stain a"></div>
+  <div class="glitch-line"></div>
+  <div class="corner tl"></div>
+  <main class="specimen">
+  <div class="page timeline-app">
+    <header class="specimen-header">
+      <div class="wordmark"><div class="wordmark-text"><span class="ddd-label">Lore // Archiv</span><strong>Timeline</strong></div></div>
+    </header>
+    <section class="hero">
+      <div>
+        <h1>Timeline</h1>
+        <p>Alle Stränge der Lore auf einer Bahn, von der Vorwelt bis ins ferne Rauschen. Die Zeitalter sind farbig hinterlegt, die Radiogegenwart 2222 bis 2226 ist aufgezogen und lässt sich bis auf den einzelnen Tag zoomen.</p>
+      </div>
+      <div><a class="hero-link" href="../index.html">Zurück zum Kanon</a></div>
+    </section>
+    <section class="toolbar proto-tools"><div class="toolbar-group action-group" id="nav"></div></section>
+    <div class="proto-board"><svg id="svg"></svg><svg id="mini"></svg></div>
+    <div class="proto-hint">Scrollen oder Zwei-Finger-Geste: zoomen. Ziehen: verschieben. Bündel anklicken: hineinzoomen. Nah genug dran: Tag anklicken.</div>
+    <div class="proto-cards" id="card"><p class="proto-hint">Klick eine Station, ein Bündel oder einen Tag an.</p></div>
+  </div>
+  </main>
+<script>
+const DATA=__DATA__;
+const MON="Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split(" ");
+const PAL=["#ff9b71","#5ad1e6","#b988ff","#8bd450","#f3c969","#ff7aa2","#6fe0b3","#7ea8ff","#ffd38d"];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+// Zeit als Dezimaljahr
+const yf=ms=>{const d=new Date(ms),y=d.getUTCFullYear(),a=Date.UTC(y,0,1),b=Date.UTC(y+1,0,1);return y+(ms-a)/(b-a)};
+const ev=DATA.map(m=>({...m,t:yf(m.timestamp_ms),
+ prec:/^\d{1,2}\./.test(m.display_label)?"day":MON.some(n=>m.display_label.startsWith(n))?"month":"none",
+ strand:(m.parent_title||"Sonstiges").replace(/\s*\(Timeline\)/,"")})).sort((a,b)=>a.t-b.t);
+const strands=[...new Set(ev.map(e=>e.strand))];
+const color=s=>PAL[strands.indexOf(s)%PAL.length];
+// Achse: ungleich gedehnt, damit 300 Jahre und einzelne Tage auf eine Linie passen. [von, bis, Breite, Name]
+const ERAS=[[2015,2066,1.3,"Vorwelt","var(--ddd-ash-400)"],[2066,2068,1.2,"Doomsday","var(--ddd-danger-500)"],[2068,2222,1.1,"Dazwischen · 154 Jahre","var(--ddd-oxide-600)"],[2222,2227,6,"Radiogegenwart","var(--ddd-amber-500)"],[2227,2335,1.4,"Fernes Rauschen","var(--ddd-signal-500)"]];
+let acc=0;ERAS.forEach(e=>{e.u=acc;acc+=e[2]});const UMAX=acc;
+const uOf=t=>{const e=ERAS.find(e=>t<e[1])||ERAS.at(-1);return e.u+(t-e[0])/(e[1]-e[0])*e[2]};
+const tOf=u=>{const e=ERAS.find(e=>u<e.u+e[2])||ERAS.at(-1);return e[0]+(u-e.u)/e[2]*(e[1]-e[0])};
+let u0=0,u1=UMAX,W=1200,anim=0,playing=0,selDay=null;
+const L=14,TOP=62,LANE=54,svg=document.getElementById("svg"),mini=document.getElementById("mini"),card=document.getElementById("card");
+const H=TOP+strands.length*LANE+24;svg.style.height=H+"px";
+const X=u=>L+(u-u0)/(u1-u0)*(W-2*L),XT=t=>X(uOf(t)),uAt=x=>u0+(x-L)/(W-2*L)*(u1-u0);
+const meas=document.createElement("canvas").getContext("2d");meas.font="12px 'Share Tech Mono', 'IBM Plex Mono', monospace";
+const fit=(s,max)=>{if(meas.measureText(s).width<=max)return s;while(s.length>3&&meas.measureText(s+"…").width>max)s=s.slice(0,-1);return s+"…"};
+function set(a,b){let span=Math.min(Math.max(b-a,.012),UMAX*1.04),c=Math.min(Math.max((a+b)/2,0),UMAX);u0=c-span/2;u1=c+span/2;render()}
+function fly(a,b){cancelAnimationFrame(anim);const c0=(u0+u1)/2,s0=u1-u0,c1=(a+b)/2,s1=b-a,t0=performance.now();
+ const step=now=>{let k=Math.min(1,(now-t0)/700);k=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+  const s=Math.exp(Math.log(s0)+(Math.log(s1)-Math.log(s0))*k),w=Math.abs(s0-s1)<1e-6?k:(s-s0)/(s1-s0),c=c0+(c1-c0)*w;set(c-s/2,c+s/2);if(k<1)anim=requestAnimationFrame(step)};anim=requestAnimationFrame(step)}
+const dayT=(y,m,d)=>yf(Date.UTC(y,m,d));
+const now=new Date(),todayT=dayT(now.getFullYear()+195,now.getMonth(),now.getDate()); // 2027 = 2222
+function axis(){let o="";const a=tOf(Math.max(u0,0)),b=tOf(Math.min(u1,UMAX));
+ ERAS.forEach((e,i)=>{const x=X(e.u),w=X(e.u+e[2])-x;if(x>W||x+w<0)return;
+  o+=`<rect x="${x}" y="0" width="${w}" height="${H}" fill="${e[4]}" fill-opacity=".16"/><rect x="${x}" y="0" width="${w}" height="26" fill="${e[4]}" fill-opacity=".30"/><line x1="${x}" x2="${x}" y1="0" y2="${H}" stroke="var(--ddd-color-line-subtle)"/>`;
+  const l=Math.max(x,0),r=Math.min(x+w,W);if(r-l>60)o+=`<text x="${(l+r)/2}" y="16" text-anchor="middle" style="fill:var(--ddd-paper-200);font-weight:700;letter-spacing:.14em">${esc(fit(e[3].toUpperCase(),r-l-30))}</text>`;
+  const ppy=w/(e[1]-e[0]),from=Math.max(e[0],Math.floor(a)),to=Math.min(e[1],Math.ceil(b)+1);
+  const tick=(px,label,strong,y=34)=>{if(px<-60||px>W+60)return;o+=`<line x1="${px}" x2="${px}" y1="${y+5}" y2="${H}" stroke="${strong?"var(--ddd-color-line-subtle)":"rgba(240,186,146,0.08)"}"/>`;if(label)o+=`<text x="${px+4}" y="${y}" style="fill:${strong?"var(--ddd-color-text)":"var(--ddd-color-muted)"};font-size:11px">${label}</text>`};
+  const step=ppy>44?1:ppy*5>44?5:ppy*10>44?10:ppy*25>44?25:50;
+  for(let y=Math.ceil(from/step)*step;y<to;y+=step){tick(X(uOf(y)),ppy<420?y:"",true);
+   if(ppy>=420)for(let m=0;m<12;m++){const mx=XT(dayT(y,m,1)),mw=ppy/12;if(mx>W+60||mx+mw<-60)continue;
+    tick(mx,mw>90?`${MON[m]} ${y}`:mw>34?MON[m].slice(0,3)+(m?"":" "+y):"",true);
+    const ppd=ppy/365;if(ppd>7)for(let d=1,n=new Date(Date.UTC(y,m+1,0)).getUTCDate();d<=n;d++){const t=dayT(y,m,d),dx=XT(t);
+     if(selDay===t.toFixed(5))o+=`<rect x="${dx}" y="38" width="${ppd}" height="${H}" fill="var(--ddd-color-signal)" fill-opacity=".13"/>`;
+     tick(dx,ppd>20||d%5==1&&d<30?d+".":"",false,50)}}}});
+ const tx=XT(todayT);if(tx>-80&&tx<W+80)o+=`<line x1="${tx}" x2="${tx}" y1="38" y2="${H}" stroke="var(--ddd-color-danger)" stroke-width="2"/><text x="${tx+5}" y="${H-5}" style="fill:var(--ddd-color-danger);font-weight:800">HEUTE</text>`;
+ return o}
+let groups=[];
+function render(){W=svg.clientWidth||1200;let o=axis();groups=[];const pxDay=XT(2222+1/365)-XT(2222);
+ strands.forEach((s,row)=>{const y=TOP+row*LANE+32,c=color(s),list=ev.filter(e=>e.strand===s),xs=list.map(e=>XT(e.t)+(e.prec==="day"&&pxDay>7?pxDay/2:0));
+  const a=xs[0],b=xs.at(-1);if(b>0&&a<W)o+=`<line x1="${Math.max(a,-10)}" x2="${Math.min(b,W+10)}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="5" opacity=".45"/>`;
+  const cl=[];list.forEach((e,i)=>{const x=xs[i],g=cl.at(-1);if(g&&x-g.last<24){g.ev.push(e);g.last=x;g.x=(g.first+x)/2}else cl.push({x,first:x,last:x,ev:[e]})});
+  let busy=-1e9;cl.forEach((g,i)=>{if(g.x<-30||g.x>W+30)return;const n=g.ev.length,id=groups.push(g)-1,e=g.ev[0];
+   o+=`<g class="st" data-g="${id}">`;
+   o+=n>1?`<circle cx="${g.x}" cy="${y}" r="${Math.min(10+n,16)}" fill="${c}"/><text x="${g.x}" y="${y+4}" text-anchor="middle" style="fill:var(--ddd-ink-900);font-weight:800">${n}</text>`
+    :`<circle cx="${g.x}" cy="${y}" r="7" fill="${e.prec==="day"?c:"var(--ddd-ink-900)"}" stroke="${c}" stroke-width="3" ${e.prec==="none"?'stroke-dasharray="3 3"':""}/>`;
+   o+=`<title>${esc(n>1?n+" Ereignisse":e.display_label+": "+e.title)}</title></g>`;
+   const room=(cl[i+1]?cl[i+1].first:W)-g.x-4,start=Math.max(g.x-6,busy+10);
+   const max=Math.min(room+(g.x-start),260);if(n===1&&max>50){const t=fit(e.title,max);o+=`<text x="${start}" y="${y+22}" style="font-size:11.5px">${esc(t)}</text>`;busy=start+meas.measureText(t).width}});
+  o+=`<rect x="6" y="${y-30}" width="${meas.measureText(s).width+22}" height="17" rx="8" fill="var(--ddd-ink-900)"/><text x="14" y="${y-18}" style="fill:${c};font-weight:700">${esc(s)}</text>`});
+ svg.innerHTML=o;drawMini()}
+function drawMini(){const w=mini.clientWidth||1200,mx=u=>L+u/UMAX*(w-2*L);let o="";
+ ERAS.forEach(e=>o+=`<rect x="${mx(e.u)}" y="0" width="${mx(e.u+e[2])-mx(e.u)}" height="54" fill="${e[4]}" fill-opacity=".22"/><line x1="${mx(e.u)}" x2="${mx(e.u)}" y1="0" y2="54" stroke="var(--ddd-color-line-subtle)"/><text x="${mx(e.u)+5}" y="50" style="fill:var(--ddd-color-muted);font-size:10px">${esc(fit(e[3],mx(e.u+e[2])-mx(e.u)-8))}</text>`);
+ ev.forEach(e=>o+=`<circle cx="${mx(uOf(e.t))}" cy="${6+strands.indexOf(e.strand)*2.4}" r="2" fill="${color(e.strand)}"/>`);
+ const a=mx(Math.max(u0,0)),b=mx(Math.min(u1,UMAX));o+=`<rect x="${a}" y="1" width="${Math.max(b-a,4)}" height="52" rx="4" fill="var(--ddd-color-signal)" fill-opacity=".1" stroke="var(--ddd-color-signal)"/>`;mini.innerHTML=o}
+const link=e=>esc(e.href);
+const box=(kicker,id,body,foot)=>`<article class="module-card"><header class="module-card-header"><span class="header-left"><i class="status-indicator-dot"></i><span>${kicker}</span></span><span class="module-card-id"${id[1]?` style="color:${id[1]}"`:""}>${esc(id[0])}</span></header><div class="module-card-body">${body}</div>${foot?`<footer class="module-card-footer">${foot}</footer>`:""}</article>`;
+const item=e=>box(esc(e.prec==="none"?"ohne Datum":e.display_label),[e.strand,color(e.strand)],`<h2>${esc(e.title)}</h2><p>${esc(e.summary||"")}</p>`,e.href?`<a href="${link(e)}">Detailseite öffnen →</a>`:"");
+function show(list){card.innerHTML=list.map(item).join("")}
+function click(x,y,target){const g=target.closest?.(".st");
+ if(g){const c=groups[+g.dataset.g];if(c.ev.length>1){const a=uOf(c.ev[0].t),b=uOf(c.ev.at(-1).t);if(b-a>.004){const pad=Math.max((b-a)*.35,.02);fly(a-pad,b+pad)}}show(c.ev);return}
+ if(XT(2222+1/365)-XT(2222)>7){const t=tOf(uAt(x)),yr=Math.floor(t),d=new Date(Date.UTC(yr,0,1)+(t-yr)*(Date.UTC(yr+1,0,1)-Date.UTC(yr,0,1))),dt=dayT(yr,d.getUTCMonth(),d.getUTCDate());
+  selDay=dt.toFixed(5);render();const hits=ev.filter(e=>e.prec==="day"&&Math.abs(e.t-dt)<.001);
+  const day=`${d.getUTCDate()}. ${MON[d.getUTCMonth()]} ${yr}`;
+  card.innerHTML=hits.length?hits.map(item).join(""):box(day,["Tag",""],"<p>Für diesen Tag ist nichts eingetragen.</p>")}}
+// Bedienung
+const zoomAt=(x,f)=>{cancelAnimationFrame(anim);const u=uAt(x);set(u-(u-u0)*f,u+(u1-u)*f)};
+const pan=dx=>{const d=dx/(W-2*L)*(u1-u0);set(u0+d,u1+d)};
+svg.addEventListener("wheel",e=>{e.preventDefault();cancelAnimationFrame(anim);if(!e.ctrlKey&&Math.abs(e.deltaX)>Math.abs(e.deltaY))return pan(e.deltaX);zoomAt(e.offsetX,Math.exp(e.deltaY*(e.ctrlKey?.012:.0022)))},{passive:false});
+let gs=1;addEventListener("gesturestart",e=>{e.preventDefault();gs=1},{passive:false});
+addEventListener("gesturechange",e=>{e.preventDefault();zoomAt(e.clientX-svg.getBoundingClientRect().left,gs/e.scale);gs=e.scale},{passive:false});
+let down=null;svg.addEventListener("pointerdown",e=>{cancelAnimationFrame(anim);down={x:e.clientX,last:e.clientX,moved:false,target:e.target}});
+addEventListener("pointermove",e=>{if(!down)return;if(Math.abs(e.clientX-down.x)>4)down.moved=true;if(down.moved){svg.classList.add("drag");pan(down.last-e.clientX)}down.last=e.clientX});
+addEventListener("pointerup",e=>{if(down&&!down.moved)click(e.clientX-svg.getBoundingClientRect().left,e.offsetY,down.target);down=null;svg.classList.remove("drag")});
+const miniGo=e=>{const w=mini.clientWidth,u=(e.offsetX-L)/(w-2*L)*UMAX,s=u1-u0;set(u-s/2,u+s/2)};
+mini.addEventListener("pointerdown",miniGo);mini.addEventListener("pointermove",e=>e.buttons&&miniGo(e));
+addEventListener("keydown",e=>{const m=(u0+u1)/2,s=u1-u0;if(e.key==="+")fly(m-s/4,m+s/4);if(e.key==="-")fly(m-s,m+s);if(e.key==="ArrowRight")fly(u0+s/4,u1+s/4);if(e.key==="ArrowLeft")fly(u0-s/4,u1-s/4)});
+addEventListener("resize",render);
+const range=(a,b)=>fly(uOf(a),uOf(b));
+const around=days=>{const m=(u0+u1)/2,t=tOf(m),inRadio=t>=2222&&t<2227,c=inRadio?m:uOf(todayT<2222?2222+days/730:todayT),s=days/365*(6/5);fly(c-s/2,c+s/2)};
+const nav=document.getElementById("nav"),btn=(label,fn,id)=>{const b=document.createElement("button");b.textContent=label;b.onclick=fn;if(id)b.id=id;nav.appendChild(b);return b};
+btn("Alles",()=>fly(0,UMAX));btn("Vorwelt",()=>range(2020,2066));btn("2066",()=>range(2066,2068));btn("Dazwischen",()=>range(2068,2222));
+for(let y=2222;y<=2226;y++)btn(String(y),()=>range(y,y+1));btn("Ferne",()=>range(2227,2335));
+nav.appendChild(Object.assign(document.createElement("span"),{className:"sp"}));
+btn("Monat",()=>around(31));btn("Woche",()=>around(8));btn("−",()=>{const m=(u0+u1)/2,s=u1-u0;fly(m-s,m+s)});btn("+",()=>{const m=(u0+u1)/2,s=u1-u0;fly(m-s/4,m+s/4)});
+const play=btn("▶ Abspielen",()=>{if(playing){cancelAnimationFrame(playing);playing=0;play.textContent="▶ Abspielen";return}
+ play.textContent="■ Stopp";const s=u1-u0,a=u0,b=a+s;const list=ev.filter(e=>uOf(e.t)>=a&&uOf(e.t)<=b),t0=performance.now();let i=0;
+ const step=n=>{const k=(n-t0)/24000,u=a+s*k;render();const x=X(u);svg.insertAdjacentHTML("beforeend",`<line x1="${x}" x2="${x}" y1="38" y2="${H}" stroke="var(--ddd-color-danger)" stroke-width="3"/>`);
+  while(i<list.length&&uOf(list[i].t)<=u)show([list[i++]]);if(k<1)playing=requestAnimationFrame(step);else{playing=0;play.textContent="▶ Abspielen";render()}};playing=requestAnimationFrame(step)},"play");
+// #2222 oder #2222-02 für Links in eine Ansicht
+const h=location.hash.slice(1).split("-").map(Number);
+[u0,u1]=h[0]?h[1]?[uOf(dayT(h[0],h[1]-1,1)),uOf(dayT(h[0],h[1],1))]:[uOf(h[0]),uOf(h[0]+1)]:[0,UMAX];
+render();
+</script></body></html>
