@@ -44,6 +44,7 @@ def stub_html(old_rel: str, new_rel: str) -> str:
         "</head>\n"
         "<body>\n"
         f'<p>Diese Seite ist umgezogen. <a href="{href}">Weiter zur neuen Adresse</a>.</p>\n'
+        '<script src="https://neatstats.net/view.js"></script>\n'
         "</body>\n"
         "</html>\n"
     )

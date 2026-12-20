@@ -40,8 +40,8 @@ python build_lore_html.py --output dist
 python generate_sitemap.py --docs-root dist --base-url https://doomsday.radio/lore
 ```
 
-The generated HTML can be checked for the shared, privacy-aware analytics
-loader without changing files:
+Die HTML-Vorlagen und Weiterleitungen laden NeatStats direkt vor `</body>`.
+Der folgende Test prüft nur den bisherigen gemeinsamen Analytics-Loader:
 
 ```bash
 python inject_umami_loader.py --docs-root dist --check

@@ -133,4 +133,6 @@ const play=btn("▶ Abspielen",()=>{if(playing){cancelAnimationFrame(playing);pl
 const h=location.hash.slice(1).split("-").map(Number);
 [u0,u1]=h[0]?h[1]?[uOf(dayT(h[0],h[1]-1,1)),uOf(dayT(h[0],h[1],1))]:[uOf(h[0]),uOf(h[0]+1)]:[0,UMAX];
 render();
-</script></body></html>
+</script>
+<script src="https://neatstats.net/view.js"></script>
+</body></html>

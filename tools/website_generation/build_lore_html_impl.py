@@ -3815,6 +3815,7 @@ def _render_absolute_timeline_page(
     }})();
   </script>
   <script defer src="/analytics-loader.js"></script>
+  <script src="https://neatstats.net/view.js"></script>
 </body>
 </html>
 """
@@ -4819,6 +4820,7 @@ def _timeline_template(
     }})();
   </script>
   <script defer src="/analytics-loader.js"></script>
+  <script src="https://neatstats.net/view.js"></script>
 </body>
 </html>
 """
@@ -5108,6 +5110,7 @@ def _glossary_template(
   </script>
   <script src="../lore-webmcp.js"></script>
   <script defer src="/analytics-loader.js"></script>
+  <script src="https://neatstats.net/view.js"></script>
 </body>
 </html>
 """
@@ -5263,6 +5266,7 @@ def _detail_template(
     </div>
   </div>
   <script defer src="/analytics-loader.js"></script>
+  <script src="https://neatstats.net/view.js"></script>
 </body>
 </html>
 """
@@ -5726,6 +5730,7 @@ def _overview_template(
   <script src="https://webmcp.dev/webmcp.js"></script>
   <script src="lore-webmcp.js"></script>
   <script defer src="/analytics-loader.js"></script>
+  <script src="https://neatstats.net/view.js"></script>
 </body>
 </html>
 """
