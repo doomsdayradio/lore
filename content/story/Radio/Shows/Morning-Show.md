@@ -43,7 +43,7 @@ Zwischen den festen Punkten läuft Musik. Der letzte Break vor der vollen Stunde
 | Zeit | Highlight | Stimme | Kurzbeschreibung |
 |---|---|---|---|
 | 6:04 | Uno Future, Tageskarte | [UNO-Orakel](../Bots/uno-orakel.md) | Das Orakel zieht drei Karten und deutet den Tag. |
-| 7:04 | [Archiv-News](Archiv-News.md) | Duo | Nachrichten aus dem Jahr 2026, aus Sicht von 2222 eingeordnet. |
+| 7:04 | [Archiv-News](Archiv-News.md) | Duo | Nachrichten aus dem realen Kalenderjahr, aus Sicht des 195 Jahre späteren Senderjahrs eingeordnet. |
 | 8:04 | Morsecode des Tages | [Piep Matze](../Bots/piep-matze.md) | Codierte Tagesnachricht zum Mitraten. |
 | 9:04 | [Band-Showcase](Band-Showcase.md) | Duo | Ein Act wird vorgestellt, damit klingt die Sendung aus. |
 

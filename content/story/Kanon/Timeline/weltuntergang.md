@@ -18,7 +18,7 @@ Diese Seite sammelt mögliche KI-Apokalypse-Szenarien als Referenzraum für Erz�
 
 ## Kalenderregel
 
-Der Doomsday-Kalender verwendet redaktionelle In-Universe-Anker statt einer durchgehend linearen Umrechnung des Gregorianischen Kalenders. **2021 IRL** ist als Vorlaufanker dem Doomsday-Jahr **2221** zugeordnet. **2027 IRL** markiert den Start von Doomsday Radio und entspricht dem Doomsday-Jahr **2222**. Der Nachrichtenlauf vom September 2026 wird deshalb im Archiv als Stoff des Jahres 2221 geführt, während die Radiogegenwart von 2222 bis 2226 läuft.
+Das Senderjahr liegt 195 Jahre nach dem realen Kalenderjahr. Der Nachrichtenlauf vom September **2026** gehört deshalb ins Senderjahr **2221**. **2027** startet Doomsday Radio im Jahr **2222**, **2028** folgt das Senderjahr **2223**. Die ersten fünf Staffeln spielen von 2222 bis 2226.
 
 Diese Regel ordnet Archivmaterial für die Erzählung. Sie macht externe Nachrichtenquellen nicht automatisch zu Lore-Kanon; kanonisch ist nur, was im Lore-Archiv ausdrücklich als belegt oder als spätere Deutung markiert wird.
 

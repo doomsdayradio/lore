@@ -2,7 +2,7 @@
 
 ## Überblick
 
-**Archiv-News** ist das historische Nachrichtenfenster von [Doomsday Radio](../../Kanon/glossar.md#doomsday-radio). Die Sendung liest Nachrichten aus dem echten Jetzt, dem Jahr `2026`, und ordnet sie aus der späteren Perspektive der Wasteland ein.
+**Archiv-News** ist das historische Nachrichtenfenster von [Doomsday Radio](../../Kanon/glossar.md#doomsday-radio). Die Sendung liest Nachrichten aus dem realen Kalenderjahr und ordnet sie aus der Perspektive der Wasteland 195 Jahre später ein.
 
 Die Sendung ist ein Format, keine feste Person. Die Stimme wird für jeden Lauf separat aus den kanonischen Moderatorinnen und Moderatoren ausgewählt.
 
@@ -17,7 +17,7 @@ Die Auswahl der Stimme ist eine redaktionelle Entscheidung pro Lauf. Das Format 
 
 ## Ablauf
 
-1. Eine Nachricht aus `2026` wird verständlich eingeführt.
+1. Eine Nachricht aus dem jeweiligen Quellenjahr wird verständlich eingeführt.
 2. Die gewählte Stimme setzt sie in Beziehung zur späteren Welt.
 3. Ein oder mehrere absurde, schwarze oder überraschend praktische Details geben dem Block eine eigene Haltung.
 4. Ein kurzer Nachhall führt zurück zum Sender und zur nächsten Strecke.

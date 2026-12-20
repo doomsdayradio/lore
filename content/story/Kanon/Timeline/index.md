@@ -11,11 +11,11 @@ Wichtige Fixpunkte:
 
 ## Doomsday-Kalender und IRL-Referenz
 
-Die Jahreszahlen des Doomsday-Kalenders sind redaktionelle In-Universe-Anker. Sie bilden keine durchgehend lineare Umrechnung des Gregorianischen Kalenders ab.
+Das **Senderjahr** ist das reale Kalenderjahr plus **195 Jahre**. Es wechselt jedes Jahr am 1. Januar. Fest datierte Ereignisse der Weltgeschichte behalten ihre Jahreszahlen.
 
-- **2021 IRL = 2221 Doomsday**: redaktioneller Vorlauf- und Gegenwartsanker.
+- **2026 IRL = 2221 Doomsday**: redaktioneller Vorlauf mit dem Nachrichtenarchiv vom September 2026.
 - **2027 IRL = 2222 Doomsday**: Start von **[Doomsday Radio](../glossar.md#doomsday-radio)**.
-- Der Nachrichtenlauf vom **September 2026 IRL** wird im Archiv dem Doomsday-Jahr **2221** zugeordnet.
+- **2028 IRL = 2223 Doomsday**: zweite Staffel.
 - Die Radiogegenwart läuft danach als In-Universe-Zyklus von **2222 bis 2226**.
 
 Diese Zuordnung ist Teil des Kanons. Sie darf nicht als Aussage der historischen Nachrichtenquellen über deren eigene Zeitrechnung gelesen werden.

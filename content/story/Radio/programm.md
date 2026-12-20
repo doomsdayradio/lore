@@ -48,14 +48,14 @@ Die Highlights: 6:04 Uno Future, 7:04 Archiv-News, 8:04 Morsecode des Tages, 9:0
 In der Morning Show lesen beide Hosts die Nachrichten zur vollen Stunde, Archiv-News gibt es dort nur um 7 Uhr. Außerhalb der Morning Show folgt die zentrale Nachrichtenstrecke von [Doomsday Radio](../Kanon/glossar.md#doomsday-radio) mit Mad Dog in dieser Reihenfolge:
 
 1. **Doomsday-News:** [Mad Dog](../Charaktere/Mad-Dog.md) berichtet über aktuelle Nachrichten aus der [Wasteland](../Kanon/glossar.md#wasteland): Fraktionen, Konflikte, Funde, Stack-Signale und andere Ereignisse der Radiogegenwart.
-2. **Archiv-News:** Direkt danach wechselt Mad Dog hörbar das Blatt einer seltenen alten Zeitung und liest Nachrichten aus dem echten Jetzt, dem Jahr `2026`.
+2. **Archiv-News:** Direkt danach wechselt Mad Dog hörbar das Blatt einer seltenen alten Zeitung und liest Nachrichten aus dem realen Kalenderjahr, 195 Jahre vor dem Senderjahr.
 3. **Wetter:** Anschließend übernimmt [ThermoBot-9](Bots/ThermoBot-9.md) mit Wetter- und Gefahrenlage.
 
 #### Archiv-News mit Mad Dog
 
 Die Archiv-News sind kein nüchterner Nachrichtenblock. Zuerst raschelt Papier: Mad Dog blättert in einer alten Zeitung und orientiert sich selbst an den Überschriften. Er liest die Artikel nicht einfach vollständig vor, sondern arbeitet sich einen nach dem anderen durch die Schlagzeilen, bis ein oder zwei Meldungen seine Aufmerksamkeit fangen.
 
-Die Überschriften und Artikel stammen aus dem News-Service. Sie können entweder lose neben der Lore stehen oder über eine plausible Verbindung mit den Doomsday-News gespiegelt werden. Mad Dog baut diese Brücken improvisiert und humorvoll: Eine Meldung aus `2026` wird zur Erklärung für einen Wasteland-Zustand, ein alter menschlicher Irrtum bekommt eine neue Bedeutung oder eine damalige Schlagzeile wird aus der Perspektive von `2222` lächerlich klein.
+Die Überschriften und Artikel stammen aus dem News-Service. Sie können entweder lose neben der Lore stehen oder über eine plausible Verbindung mit den Doomsday-News gespiegelt werden. Mad Dog baut diese Brücken improvisiert und humorvoll: Eine Meldung aus `2026` wird zur Erklärung für einen Wasteland-Zustand, ein alter menschlicher Irrtum bekommt eine neue Bedeutung oder eine damalige Schlagzeile wird aus der Perspektive von `2221` lächerlich klein.
 
 Die Stimmung ist leicht spöttisch gegenüber den Menschen von damals, aber nicht bösartig. Mad Dog darf über die Absurdität alter Gewissheiten lachen, sich in einem Artikel festlesen und seine eigene Orientierungslosigkeit zum Teil des Formats machen.
 
@@ -71,7 +71,7 @@ Nach der kurzen Musikmoderation folgt ein kleiner **Doomsday-Radio-Jingle**. Ers
 DOOMSDAY-NEWS
        aktuelle Wasteland-Lage mit Mad Dog
 ARCHIV-NEWS
-       Papier raschelt; Mad Dog liest alte 2026er Schlagzeilen,
+       Papier raschelt; Mad Dog liest 195 Jahre alte Schlagzeilen,
        findet 1-2 Artikel interessant und baut Lore-Brücken
        Meta-Gag mit der seltenen Zeitung
 WETTER
