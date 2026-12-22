@@ -17,3 +17,7 @@ Die Musik bei [Doomsday Radio](../../Kanon/glossar.md#doomsday-radio) läuft vol
 - [Rostköter](Rostkoeter.md)
 - [Buttercup & the Bone Orchard](Buttercup-Bone-Orchard.md)
 - [Monsieur Boulon](Monsieur-Boulon.md)
+- [Jolie Watt](Jolie-Watt.md)
+- [Boyz After Dark](Boyz-After-Dark.md)
+- [Trance-Poet](Trance-Poet.md)
+- [Stack Cover Songs](Stack-Cover-Songs.md)
